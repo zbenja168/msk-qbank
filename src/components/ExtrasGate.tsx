@@ -35,7 +35,7 @@ export function ExtrasGate() {
         {offline ? (
           <p className="text-sm text-slate-300 mb-5">Check your connection and try again.</p>
         ) : (
-          <p className="text-sm text-slate-300 mb-5">Free: sign in, then reopen this QBank from your Active Transport home.</p>
+          <p className="text-sm text-slate-300 mb-5">Free with an Active Transport account. Sign in and you'll come straight back here.</p>
         )}
         <div className="flex items-center justify-end gap-3">
           <button
@@ -47,9 +47,7 @@ export function ExtrasGate() {
           </button>
           {!offline && (
             <a
-              href="https://activetransport.app/login"
-              target="_blank"
-              rel="noopener noreferrer"
+              href={`https://activetransport.app/tools/signin?next=${encodeURIComponent(location.href)}`}
               className="text-sm font-semibold rounded-lg bg-teal-500 hover:bg-teal-400 text-slate-950 px-4 py-2"
             >
               Sign in to Active Transport
