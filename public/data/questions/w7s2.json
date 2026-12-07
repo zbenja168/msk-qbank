@@ -1,0 +1,578 @@
+{
+  "categoryId": "w7s2",
+  "categoryName": "Session 2",
+  "questions": [
+    {
+      "id": "mk59-001",
+      "stem": "A 41-year-old woman with ulcerative colitis has a rapidly enlarging, exquisitely painful ulcer on her right shin that began as a small pustule 10 days ago. The ulcer has a violaceous border with intact epidermis at its edge and a moist, purulent base. Bacterial and fungal cultures of the exudate are negative. Which of the following is the most likely diagnosis?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Calciphylaxis"
+        },
+        {
+          "label": "B",
+          "text": "Necrobiosis lipoidica"
+        },
+        {
+          "label": "C",
+          "text": "Pyoderma gangrenosum"
+        },
+        {
+          "label": "D",
+          "text": "Sweet syndrome"
+        },
+        {
+          "label": "E",
+          "text": "Venous leg ulcer"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "A painful, sterile, rapidly enlarging ulcer with a violaceous border in a patient with IBD is pyoderma gangrenosum.",
+        "whyCorrect": "Pyoderma gangrenosum produces painful, purulent, rapidly evolving ulcers with a violaceous border, moist base and intact epidermis at the edges. Although it looks infectious, cultures are sterile. Inflammatory bowel disease, especially ulcerative colitis, is its most common internal association.",
+        "whyWrongByChoice": {
+          "A": "Calciphylaxis occurs in end-stage renal disease with rock-hard, purpuric plaques over fatty areas such as the thigh and abdomen.",
+          "B": "Necrobiosis lipoidica begins as slowly evolving yellow-red indurated shin plaques, not a rapidly expanding purulent ulcer.",
+          "D": "Sweet syndrome causes brightly erythematous, purulent plaques (often face and arms) with fever and leukocytosis, not a deep expanding ulcer.",
+          "E": "Venous ulcers are painless, shallow and irregular, on the medial ankle, with edema and hemosiderin staining."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "pyoderma gangrenosum",
+        "neutrophilic dermatosis",
+        "inflammatory bowel disease"
+      ],
+      "topicId": "cutaneous-manifestations-of-internal-disease",
+      "topicName": "Cutaneous Manifestations of Internal Disease",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mk59-002",
+      "stem": "Two weeks after streptococcal pharyngitis, a 47-year-old man develops a temperature of 39.2 C (102.6 F), joint aches, and tender, bright red plaques with pustular surfaces on his face, neck and forearms. Leukocyte count is 24,000/mm3 with neutrophilia. Cultures of the lesions are sterile, and biopsy shows a dense dermal infiltrate of neutrophils. Which of the following is the most appropriate treatment?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Intravenous sodium thiosulfate"
+        },
+        {
+          "label": "B",
+          "text": "Intravenous vancomycin and cefepime"
+        },
+        {
+          "label": "C",
+          "text": "Oral pentoxifylline"
+        },
+        {
+          "label": "D",
+          "text": "Surgical debridement of plaques"
+        },
+        {
+          "label": "E",
+          "text": "Systemic corticosteroids"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "Sweet syndrome mimics infection but is sterile and responds briskly to systemic corticosteroids.",
+        "whyCorrect": "This is Sweet syndrome (acute febrile neutrophilic dermatosis), which can follow streptococcal and viral infections. It is very responsive to systemic corticosteroids, and post-infectious cases usually remit with treatment within a few weeks.",
+        "whyWrongByChoice": {
+          "A": "Sodium thiosulfate is a treatment for calciphylaxis in end-stage renal disease.",
+          "B": "Fever and purulent-looking plaques make Sweet syndrome look infectious, but the cultures are negative; antibiotics do not treat it.",
+          "C": "Pentoxifylline improves skin blood flow and is used for necrobiosis lipoidica.",
+          "D": "Neutrophilic dermatoses are not treated surgically; trauma can worsen neutrophilic lesions such as pyoderma gangrenosum (pathergy)."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "Sweet syndrome",
+        "treatment",
+        "corticosteroids"
+      ],
+      "topicId": "cutaneous-manifestations-of-internal-disease",
+      "topicName": "Cutaneous Manifestations of Internal Disease",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mk59-003",
+      "stem": "A 24-year-old woman has a 2-week history of tender, warm, firm red nodules on both shins. New nodules appear every few days, and none has drained or ulcerated. Three weeks ago she had a sore throat with fever. She takes no medications. Which of the following tests is most likely to identify the cause of her skin findings?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Ankle-brachial index"
+        },
+        {
+          "label": "B",
+          "text": "Antistreptolysin O titer"
+        },
+        {
+          "label": "C",
+          "text": "Hemoglobin A1c level"
+        },
+        {
+          "label": "D",
+          "text": "Serum bile acid level"
+        },
+        {
+          "label": "E",
+          "text": "Serum protein electrophoresis"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "Erythema nodosum after a sore throat calls for an antistreptolysin O titer to document recent streptococcal infection.",
+        "whyCorrect": "Symmetric, tender, indurated shin nodules that do not drain are erythema nodosum. Recent streptococcal infection is a classic trigger, and an antistreptolysin O titer evaluates for it.",
+        "whyWrongByChoice": {
+          "A": "The ankle-brachial index is abnormal in arterial disease with painful punched-out ulcers, not tender nodules.",
+          "C": "Diabetes screening is indicated for necrobiosis lipoidica, which forms yellow-red atrophic shin plaques.",
+          "D": "Serum bile acids diagnose intrahepatic cholestasis of pregnancy, which causes itch without a primary rash.",
+          "E": "Electrophoresis looks for monoclonal gammopathy, an association of pyoderma gangrenosum and Sweet syndrome."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "erythema nodosum",
+        "streptococcal infection",
+        "ASO titer"
+      ],
+      "topicId": "cutaneous-manifestations-of-internal-disease",
+      "topicName": "Cutaneous Manifestations of Internal Disease",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mk59-004",
+      "stem": "A 62-year-old obese woman on hemodialysis for 6 years has excruciating pain in her lower abdominal pannus and inner thighs. Examination shows stony-hard, indurated plaques with bruise-like violaceous discoloration and a central black eschar. Serum phosphate and parathyroid hormone are markedly elevated. A deep incisional biopsy is most likely to show which of the following?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Dense dermal neutrophils without organisms"
+        },
+        {
+          "label": "B",
+          "text": "Fat necrosis with calcified arteriolar media"
+        },
+        {
+          "label": "C",
+          "text": "Lipid-laden histiocytes in the dermis"
+        },
+        {
+          "label": "D",
+          "text": "Mucin deposited throughout the dermis"
+        },
+        {
+          "label": "E",
+          "text": "Subepidermal split with immune deposits"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "Calciphylaxis biopsy shows fat necrosis and calcification of the media of subcutaneous arterioles.",
+        "whyCorrect": "Calciphylaxis (calcific uremic arteriolopathy) is a panniculitis of end-stage renal disease driven by calcium-phosphorus imbalance. Biopsy shows fat necrosis and calcification of the media of subcutaneous arterioles, which impairs blood flow and leads to necrosis and gangrene.",
+        "whyWrongByChoice": {
+          "A": "A sterile neutrophilic infiltrate is the pattern of Sweet syndrome and pyoderma gangrenosum.",
+          "C": "Lipid-containing histiocytes define xanthomas, which are yellow papules or nodules, not painful necrotic plaques.",
+          "D": "Mucin (glycosaminoglycan) deposition is pretibial myxedema in Graves disease.",
+          "E": "A subepidermal blister with immunologic features is pemphigoid gestationis or bullous pemphigoid."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "calciphylaxis",
+        "calcific uremic arteriolopathy",
+        "histopathology"
+      ],
+      "topicId": "cutaneous-manifestations-of-internal-disease",
+      "topicName": "Cutaneous Manifestations of Internal Disease",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mk59-005",
+      "stem": "A 38-year-old woman has slowly enlarging, indurated yellow-red plaques on both shins that have been present for 2 years. The centers have become shiny and atrophic with visible telangiectasias, and one has developed a small ulcer. She reports no medical problems and takes no medications. Which of the following is the most appropriate next step in evaluation?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Check a fasting lipid panel"
+        },
+        {
+          "label": "B",
+          "text": "Measure an antistreptolysin O titer"
+        },
+        {
+          "label": "C",
+          "text": "Obtain serum bile acid levels"
+        },
+        {
+          "label": "D",
+          "text": "Order a chest radiograph"
+        },
+        {
+          "label": "E",
+          "text": "Screen for diabetes mellitus"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "Necrobiosis lipoidica should prompt screening for diabetes.",
+        "whyCorrect": "Necrobiosis lipoidica is a vascular skin disorder of patients with diabetes and prediabetes. Its yellow-red indurated shin plaques evolve slowly to atrophic, telangiectatic and ulcerated lesions, and every patient with it should be screened for diabetes.",
+        "whyWrongByChoice": {
+          "A": "A lipid panel suits xanthomas, which are lipid-laden histiocytic papules and nodules, not atrophic telangiectatic plaques.",
+          "B": "ASO titers evaluate streptococcal triggers of erythema nodosum, which forms tender nodules that do not become atrophic.",
+          "C": "Bile acids are used for intrahepatic cholestasis of pregnancy.",
+          "D": "A chest radiograph looks for sarcoidosis behind erythema nodosum."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "necrobiosis lipoidica",
+        "diabetes screening"
+      ],
+      "topicId": "cutaneous-manifestations-of-internal-disease",
+      "topicName": "Cutaneous Manifestations of Internal Disease",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mk59-006",
+      "stem": "A 29-year-old man has firm, yellowish nodules over both elbows and knees and thickened, nodular Achilles tendons. His father had a myocardial infarction at age 45. Biopsy of an elbow nodule shows histiocytes filled with lipid. Which of the following laboratory abnormalities is most likely?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Elevated serum bile acids"
+        },
+        {
+          "label": "B",
+          "text": "Elevated serum LDL cholesterol"
+        },
+        {
+          "label": "C",
+          "text": "Elevated serum phosphate"
+        },
+        {
+          "label": "D",
+          "text": "Elevated serum triglycerides"
+        },
+        {
+          "label": "E",
+          "text": "Low TSH with high free T4"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "Tuberous and tendinous xanthomas point to hypercholesterolemia.",
+        "whyCorrect": "Tuberous and tendinous xanthomas are large nodular lesions over joints and tendons and are associated with hypercholesterolemia. Treatment is management of the underlying lipid disorder.",
+        "whyWrongByChoice": {
+          "A": "Raised bile acids indicate intrahepatic cholestasis of pregnancy.",
+          "C": "A disordered calcium-phosphorus balance underlies calciphylaxis in end-stage renal disease.",
+          "D": "Hypertriglyceridemia is linked to eruptive xanthomas, small yellow papules that appear in crops, not large nodules over joints.",
+          "E": "Hyperthyroidism causes dry skin and hair shedding, not lipid-laden tendon nodules."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "tuberous xanthoma",
+        "tendinous xanthoma",
+        "hypercholesterolemia"
+      ],
+      "topicId": "cutaneous-manifestations-of-internal-disease",
+      "topicName": "Cutaneous Manifestations of Internal Disease",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mk59-007",
+      "stem": "A 26-year-old primigravida at 37 weeks' gestation has 1 week of intensely itchy, red, non-scaly papules and plaques that began within the stretch marks on her abdomen and have spread to her thighs. The skin around her navel is clear, and there are no vesicles or bullae. Which of the following is the most appropriate management?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Immediate induction of labor"
+        },
+        {
+          "label": "B",
+          "text": "Oral prednisone and fetal growth scans"
+        },
+        {
+          "label": "C",
+          "text": "Rest and oral indomethacin"
+        },
+        {
+          "label": "D",
+          "text": "Topical corticosteroids and antihistamines"
+        },
+        {
+          "label": "E",
+          "text": "Ursodeoxycholic acid and timed delivery"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "PUPPP is managed with topical corticosteroids and antihistamines; it is harmless to the fetus.",
+        "whyCorrect": "Itchy urticarial papules and plaques in the striae of a first pregnancy in the third trimester, sparing the umbilicus and without blisters, are PUPPP (polymorphic eruption of pregnancy). It poses no threat to the fetus, resolves with delivery, and is treated with topical steroids and antihistamines.",
+        "whyWrongByChoice": {
+          "A": "PUPPP poses no fetal risk and resolves after delivery; it is not an indication to deliver.",
+          "B": "Oral steroids with fetal monitoring fit pemphigoid gestationis, which involves the umbilicus and blisters.",
+          "C": "Rest and an NSAID such as indomethacin treat erythema nodosum.",
+          "E": "Ursodeoxycholic acid with delivery timed by bile acids is for intrahepatic cholestasis of pregnancy, which has no primary rash."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "PUPPP",
+        "polymorphic eruption of pregnancy",
+        "management"
+      ],
+      "topicId": "cutaneous-manifestations-of-internal-disease",
+      "topicName": "Cutaneous Manifestations of Internal Disease",
+      "tier": "core"
+    },
+    {
+      "id": "mk59-008",
+      "stem": "A 45-year-old woman was treated with radioactive iodine for Graves disease 1 year ago and is now euthyroid on levothyroxine. She has firm, waxy, skin-colored to yellow-brown plaques on both anterior lower legs. A biopsy of one plaque would most likely show dermal deposition of which of the following?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Calcium phosphate salts"
+        },
+        {
+          "label": "B",
+          "text": "Glycosaminoglycans"
+        },
+        {
+          "label": "C",
+          "text": "Hemosiderin pigment"
+        },
+        {
+          "label": "D",
+          "text": "Lipid-laden histiocytes"
+        },
+        {
+          "label": "E",
+          "text": "Sterile neutrophils"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "Pretibial myxedema is mucin (glycosaminoglycan) deposition in the lower-leg skin of treated Graves patients.",
+        "whyCorrect": "Pretibial myxedema is deposition of mucin (glycosaminoglycans) in the skin of the lower extremity, classically in euthyroid post-treatment patients with Graves disease.",
+        "whyWrongByChoice": {
+          "A": "Calcium deposition in arteriolar walls is the lesion of calciphylaxis.",
+          "C": "Hemosiderin causes the brown hyperpigmentation around venous leg ulcers.",
+          "D": "Lipid-laden histiocytes make up xanthomas.",
+          "E": "A sterile neutrophilic infiltrate is the neutrophilic dermatoses, Sweet syndrome and pyoderma gangrenosum."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "pretibial myxedema",
+        "Graves disease",
+        "mucin"
+      ],
+      "topicId": "cutaneous-manifestations-of-internal-disease",
+      "topicName": "Cutaneous Manifestations of Internal Disease",
+      "tier": "core"
+    },
+    {
+      "id": "mk59-009",
+      "stem": "Three weeks after an allogeneic bone marrow transplant for acute myeloid leukemia, a 34-year-old man develops a pruritic morbilliform rash that began on his palms, soles, shoulders and the nape of his neck and is becoming confluent over the trunk. He also has watery diarrhea and a rising bilirubin. Which of the following best explains his rash?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Donor immune cells attacking recipient tissue"
+        },
+        {
+          "label": "B",
+          "text": "Neutrophil infiltration during marrow recovery"
+        },
+        {
+          "label": "C",
+          "text": "Paraneoplastic reaction to relapsed leukemia"
+        },
+        {
+          "label": "D",
+          "text": "Radiation injury from conditioning therapy"
+        },
+        {
+          "label": "E",
+          "text": "Recipient immune cells rejecting donor marrow"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": {
+        "summary": "Acute GVHD is donor immune cells attacking the host's skin, gut and liver within 100 days of transplant.",
+        "whyCorrect": "Graft-versus-host disease occurs when donated immune cells (the graft) attack the recipient (host), most commonly the skin, GI tract and liver. Acute GVHD occurs within 100 days and starts as a morbilliform rash on the palms, soles, shoulders and nape that mimics a drug eruption and can become erythroderma.",
+        "whyWrongByChoice": {
+          "B": "Neutrophilic infiltration describes Sweet syndrome, which produces bright red purulent plaques, not a morbilliform rash with gut and liver injury.",
+          "C": "Paraneoplastic rashes such as erythema gyratum repens are annular and whirling and do not come with diarrhea and cholestasis after transplant.",
+          "D": "Radiation dermatitis is confined to the radiation field and does not affect the gut and liver.",
+          "E": "This reverses the direction; in GVHD the transplanted immune cells attack the host."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "acute graft-versus-host disease",
+        "mechanism"
+      ],
+      "topicId": "cutaneous-manifestations-of-internal-disease",
+      "topicName": "Cutaneous Manifestations of Internal Disease",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mk59-010",
+      "stem": "A 70-year-old man received radiation therapy to his scalp for a tumor 25 years ago. The treated area is atrophic and shiny with numerous telangiectasias and mottled hypopigmentation and hyperpigmentation. A 1-cm ulcer within the treated field has not healed in 4 months despite good wound care. Which of the following is the most appropriate next step?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Continued petrolatum dressings"
+        },
+        {
+          "label": "B",
+          "text": "Oral pentoxifylline therapy"
+        },
+        {
+          "label": "C",
+          "text": "Systemic corticosteroids and cyclosporine"
+        },
+        {
+          "label": "D",
+          "text": "Tissue biopsy of the lesion"
+        },
+        {
+          "label": "E",
+          "text": "Twice-daily topical corticosteroid"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "A nonhealing ulcer in an old radiation field must be biopsied for a secondary skin cancer such as basal cell carcinoma.",
+        "whyCorrect": "Chronic radiation dermatitis appears months to years after treatment as atrophic scarring with telangiectasias and pigment change and can break down to ulcers. Secondary skin malignancies, especially basal cell carcinoma, can arise decades later, so any nonhealing ulcer in a radiation zone should be biopsied.",
+        "whyWrongByChoice": {
+          "A": "Petrolatum wound care is for acute radiation dermatitis; a persistent ulcer in an old field needs tissue diagnosis.",
+          "B": "Pentoxifylline improves skin blood flow in necrobiosis lipoidica; it does not evaluate a suspicious ulcer.",
+          "C": "These treat pyoderma gangrenosum and GVHD, not a possible cancer in a radiation field.",
+          "E": "Topical steroids do not address the risk that the ulcer is a secondary malignancy."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "chronic radiation dermatitis",
+        "secondary malignancy",
+        "basal cell carcinoma"
+      ],
+      "topicId": "cutaneous-manifestations-of-internal-disease",
+      "topicName": "Cutaneous Manifestations of Internal Disease",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mk59-011",
+      "stem": "A 68-year-old man who smokes has a painful ulcer over his lateral malleolus. The pain worsens when he walks and when he lies in bed with his legs raised. The ulcer is deep with sharply demarcated, punched-out edges; the foot is cool, and the dorsalis pedis pulse is faint. Which of the following is the most appropriate definitive treatment?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Graduated compression stockings"
+        },
+        {
+          "label": "B",
+          "text": "Intralesional corticosteroid injection"
+        },
+        {
+          "label": "C",
+          "text": "Offloading and callus debridement"
+        },
+        {
+          "label": "D",
+          "text": "Revascularization by vascular surgery"
+        },
+        {
+          "label": "E",
+          "text": "Systemic corticosteroids and infliximab"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "Arterial ulcers are ischemic and treated by restoring blood flow, such as vascular surgery.",
+        "whyCorrect": "Arterial ulcers are caused by ischemia. They are painful (worse with exercise or elevation), deep, punched-out and well defined over bony prominences such as the lateral ankle, with cool skin, diminished pulses and an abnormal ABI. Treatment aims to improve circulation, such as vascular surgery.",
+        "whyWrongByChoice": {
+          "A": "Compression improves venous outflow for painless medial venous ulcers and could worsen ischemia.",
+          "B": "Intralesional steroids treat necrobiosis lipoidica, not an ischemic ulcer.",
+          "C": "Offloading pressure suits callus-rimmed diabetic neuropathic ulcers, which are painless.",
+          "E": "These treat pyoderma gangrenosum, which is purulent with a violaceous border, not ischemic."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "arterial ulcer",
+        "peripheral arterial disease",
+        "treatment"
+      ],
+      "topicId": "cutaneous-manifestations-of-internal-disease",
+      "topicName": "Cutaneous Manifestations of Internal Disease",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mk59-012",
+      "stem": "A 30-year-old woman with a history of two second-trimester pregnancy losses and a deep venous clot in her calf presents with painful purpuric lesions on her thighs. The lesions have angulated, branching, stellate borders, and several have dusky, necrotic centers. Which of the following mechanisms best explains the shape of these lesions?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Acquired platelet function defect"
+        },
+        {
+          "label": "B",
+          "text": "Deficiency of procoagulant factors"
+        },
+        {
+          "label": "C",
+          "text": "Inflammation of postcapillary venules"
+        },
+        {
+          "label": "D",
+          "text": "Occlusion of dermal vessel lumens"
+        },
+        {
+          "label": "E",
+          "text": "Reduced circulating platelet number"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "Retiform (branching, stellate) purpura signals vessel occlusion, as in antiphospholipid antibody syndrome.",
+        "whyCorrect": "Purpura with branching, angulated or stellate edges is retiform purpura, caused by occlusion of vessels with thrombotic or embolic material. Loss of perfusion produces necrosis, and antiphospholipid antibody syndrome is on its differential.",
+        "whyWrongByChoice": {
+          "A": "Platelet dysfunction, as from NSAIDs or renal failure, also produces petechiae.",
+          "B": "Coagulation defects produce macular ecchymoses of 1 cm or more, not stellate necrotic purpura.",
+          "C": "Small-vessel vasculitis of postcapillary venules produces round purpura, not branching lesions.",
+          "E": "Thrombocytopenia produces petechiae 4 mm or smaller."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "retiform purpura",
+        "vaso-occlusion",
+        "antiphospholipid antibody syndrome"
+      ],
+      "topicId": "cutaneous-manifestations-of-internal-disease",
+      "topicName": "Cutaneous Manifestations of Internal Disease",
+      "tier": "core",
+      "hy": true
+    }
+  ]
+}

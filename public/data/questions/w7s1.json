@@ -1,0 +1,1723 @@
+{
+  "categoryId": "w7s1",
+  "categoryName": "Session 1",
+  "questions": [
+    {
+      "id": "mk56-001",
+      "stem": "A 4-year-old boy has several large, flaccid, fluid-filled sacs on his chin that rupture and leave thin crusts. He is afebrile and otherwise well, and the rest of his skin is normal. Culture of the fluid grows a gram-positive coccus in clusters. Which of the following best describes how this organism produces the lesions?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Erythrogenic toxin triggering a diffuse sandpaper-like rash"
+        },
+        {
+          "label": "B",
+          "text": "Immune complexes deposited along the dermal blood vessels"
+        },
+        {
+          "label": "C",
+          "text": "Lecithinase (phospholipase C) lysing cell membranes in muscle"
+        },
+        {
+          "label": "D",
+          "text": "Perivascular bacterial invasion causing necrosis of the dermis"
+        },
+        {
+          "label": "E",
+          "text": "Toxin cleavage of desmoglein-1 in the stratum granulosum"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "Bullous impetigo is caused only by S aureus, whose epidermolytic (exfoliative) toxin cleaves desmoglein-1 in the stratum granulosum.",
+        "whyCorrect": "S aureus is the exclusive cause of bullous impetigo. Its epidermolytic toxin predominantly cleaves desmoglein-1, degrading the desmosomes that link keratinocytes in the stratum granulosum, so the epidermal layers separate and form large fluid-filled sacs.",
+        "whyWrongByChoice": {
+          "A": "Erythrogenic toxin is a group A streptococcal product that causes the rash of scarlet fever, not localized blisters.",
+          "B": "Immune complexes formed against nephritogenic toxins damage the kidney in postinfectious glomerulonephritis; they do not split the epidermis.",
+          "C": "Clostridial alpha toxin is a lecithinase that destroys muscle in gas gangrene.",
+          "D": "Perivascular invasion with necrosis describes ecthyma gangrenosum from Pseudomonas bacteremia."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "bullous impetigo",
+        "exfoliative toxin",
+        "desmoglein-1"
+      ],
+      "topicId": "bacterial-infections-of-the-skin-and-soft-tissue",
+      "topicName": "Bacterial Infections of the Skin and Soft Tissue",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mk56-002",
+      "stem": "A 7-year-old girl is brought in for puffy eyelids and cola-colored urine. Two weeks ago she had yellow, honey-colored crusted sores around her nose that a summer camp nurse noted. Blood pressure is mildly elevated. Which of the following best explains her current illness?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Bloodborne exfoliative toxin splitting the epidermis"
+        },
+        {
+          "label": "B",
+          "text": "Direct bacterial invasion of the renal parenchyma"
+        },
+        {
+          "label": "C",
+          "text": "Erythrogenic toxin released by group A Streptococcus"
+        },
+        {
+          "label": "D",
+          "text": "Immune complexes formed against nephritogenic toxins"
+        },
+        {
+          "label": "E",
+          "text": "Septic emboli from infective endocarditis to the kidney"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "Postinfectious glomerulonephritis follows impetigo by about 2 weeks and is an immune-complex disease triggered by nephritogenic toxins.",
+        "whyCorrect": "The most concerning complication of impetigo is postinfectious glomerulonephritis. Immune complexes form in response to nephritogenic toxins released by the bacteria, most commonly S pyogenes, and damage the kidney about 2 weeks later, causing edema, hematuria and reduced renal function that usually resolve on their own.",
+        "whyWrongByChoice": {
+          "A": "Bloodborne exfoliative toxin causes staphylococcal scalded skin syndrome, not hematuria and edema.",
+          "B": "The kidney injury after impetigo is immune-mediated, not a direct infection of the kidney.",
+          "C": "Erythrogenic toxin produces the scarlet fever rash and strawberry tongue.",
+          "E": "Embolic phenomena of endocarditis produce Janeway lesions and Osler nodes; nothing suggests endocarditis here."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "impetigo",
+        "postinfectious glomerulonephritis",
+        "Streptococcus pyogenes"
+      ],
+      "topicId": "bacterial-infections-of-the-skin-and-soft-tissue",
+      "topicName": "Bacterial Infections of the Skin and Soft Tissue",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mk56-003",
+      "stem": "A 26-year-old man has an itchy eruption of red papules and pustules centered on hair follicles over his trunk and the areas covered by his swim trunks. It began 2 days after a weekend at a rental cabin with a poorly maintained spa. Which organism is most likely responsible?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Bacillus anthracis"
+        },
+        {
+          "label": "B",
+          "text": "Corynebacterium minutissimum"
+        },
+        {
+          "label": "C",
+          "text": "Haemophilus ducreyi"
+        },
+        {
+          "label": "D",
+          "text": "Pseudomonas aeruginosa"
+        },
+        {
+          "label": "E",
+          "text": "Streptococcus pyogenes"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "Inadequately chlorinated hot tubs cause an itchy folliculitis of covered areas, especially the trunk, from Pseudomonas aeruginosa.",
+        "whyCorrect": "Exposure to contaminated hot tubs, pools or baths causes hot tub folliculitis from water-borne organisms, especially Pseudomonas aeruginosa. It is classically itchy and occurs in covered areas of the body, especially the trunk.",
+        "whyWrongByChoice": {
+          "A": "B anthracis causes a painless black eschar with non-pitting edema in people handling wool, hides or livestock.",
+          "B": "C minutissimum causes erythrasma, reddish-brown scaling patches in intertriginous sites.",
+          "C": "H ducreyi causes chancroid, a painful genital ulcer.",
+          "E": "S pyogenes causes impetigo, erysipelas and necrotizing fasciitis, not water-borne folliculitis."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "hot tub folliculitis",
+        "Pseudomonas aeruginosa"
+      ],
+      "topicId": "bacterial-infections-of-the-skin-and-soft-tissue",
+      "topicName": "Bacterial Infections of the Skin and Soft Tissue",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mk56-004",
+      "stem": "A 68-year-old woman has 1 day of fever, chills and a painful, bright red, raised plaque on her cheek extending toward the ear. The plaque has a sharply demarcated edge, and a preauricular node is swollen and tender. Which level of the skin is primarily involved?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Fascial planes overlying the muscle"
+        },
+        {
+          "label": "B",
+          "text": "Reticular dermis and subcutaneous fat"
+        },
+        {
+          "label": "C",
+          "text": "Skeletal muscle beneath the fascia"
+        },
+        {
+          "label": "D",
+          "text": "Stratum granulosum of the epidermis"
+        },
+        {
+          "label": "E",
+          "text": "Upper dermis and superficial lymphatics"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "Erysipelas is an S pyogenes infection of the upper dermis and superficial lymphatics with a raised, well-defined border, often on the face.",
+        "whyCorrect": "Erysipelas presents with fever, chills and a tender red rash with a well-defined border, often with local lymph node swelling, and is most common on the face and around the ear. It is an infection of the upper (superficial) dermis that involves the superficial lymphatics.",
+        "whyWrongByChoice": {
+          "A": "Infection of the fascial planes is necrotizing fasciitis, with pain out of proportion and rapid progression.",
+          "B": "Reticular dermis and subcutaneous fat are involved in cellulitis, which has ill-defined borders and usually affects the leg.",
+          "C": "Muscle is the level of gas gangrene (clostridial myonecrosis).",
+          "D": "Splitting in the stratum granulosum is the level of bullous impetigo and scalded skin syndrome."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "erysipelas",
+        "skin level",
+        "lymphatics"
+      ],
+      "topicId": "bacterial-infections-of-the-skin-and-soft-tissue",
+      "topicName": "Bacterial Infections of the Skin and Soft Tissue",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mk56-005",
+      "stem": "A 59-year-old man with obesity and a venous leg ulcer has 3 days of a warm, swollen, painful red area on his left shin. The erythema fades gradually into normal skin without a clear edge. Temperature is 38.2 C, and the right leg is normal. Which of the following is the most likely diagnosis?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Cellulitis"
+        },
+        {
+          "label": "B",
+          "text": "Erysipelas"
+        },
+        {
+          "label": "C",
+          "text": "Erythema nodosum"
+        },
+        {
+          "label": "D",
+          "text": "Erythrasma"
+        },
+        {
+          "label": "E",
+          "text": "Necrotizing fasciitis"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": {
+        "summary": "Cellulitis is a warm, red, painful, swollen, usually unilateral leg infection with ill-defined borders.",
+        "whyCorrect": "Cellulitis presents with all the cardinal signs of inflammation: warmth, erythema, pain and edema. Its borders are often ill-defined, in contrast to the well-demarcated border of erysipelas, it most often affects the lower extremity and is almost always unilateral. Skin breaks such as a venous leg ulcer, and obesity, are risk factors.",
+        "whyWrongByChoice": {
+          "B": "Erysipelas has a raised, sharply demarcated border and most often affects the face.",
+          "C": "Erythema nodosum is in the differential of cellulitis but does not arise from an infected ulcer with fever and spreading erythema.",
+          "D": "Erythrasma is a reddish-brown scaling patch in intertriginous sites, not a warm painful swelling of the shin.",
+          "E": "Necrotizing fasciitis shows pain out of proportion to the exam, edema beyond the erythema, crepitus, bullae or necrosis."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "cellulitis",
+        "diagnosis"
+      ],
+      "topicId": "bacterial-infections-of-the-skin-and-soft-tissue",
+      "topicName": "Bacterial Infections of the Skin and Soft Tissue",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mk56-006",
+      "stem": "A 31-year-old man has a 3-cm fluctuant, very tender nodule in the axilla with a central pustular apex. A friend gave him oral antibiotics a week ago, but the lesion is unchanged. Which of the following best explains why antibiotics alone have not cured this lesion?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Abscesses are usually caused by gram-negative organisms"
+        },
+        {
+          "label": "B",
+          "text": "The causative organism forms endospores within the cavity"
+        },
+        {
+          "label": "C",
+          "text": "The center of the lesion lacks a good blood supply"
+        },
+        {
+          "label": "D",
+          "text": "The organism is usually located in the overlying epidermis"
+        },
+        {
+          "label": "E",
+          "text": "The toxin acts at a distance from the infected follicle"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "An abscess needs incision and drainage because antibiotics cannot reach its poorly perfused center.",
+        "whyCorrect": "Antibiotics alone do not cure an abscess. The center of an abscess lacks a good blood supply, so antibiotics never reach the bacteria there, and incision and drainage is always necessary for healing.",
+        "whyWrongByChoice": {
+          "A": "S aureus, often MRSA, is the most common cause of an abscess.",
+          "B": "Endospore formation describes Clostridium and Bacillus, not the usual abscess organism.",
+          "D": "An abscess forms when follicular infection breaks into the dermis and subcutaneous layer, not the epidermis.",
+          "E": "The abscess is a local collection of pus; distant toxin effects are not why antibiotics fail."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "abscess",
+        "incision and drainage",
+        "treatment rationale"
+      ],
+      "topicId": "bacterial-infections-of-the-skin-and-soft-tissue",
+      "topicName": "Bacterial Infections of the Skin and Soft Tissue",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mk56-007",
+      "stem": "A 54-year-old man with diabetes had a laparoscopic hernia repair 2 days ago. He now has fever and excruciating pain at the incision, far worse than the faint, ill-defined redness would suggest. Swelling extends well past the redness, there is crackling under the skin on palpation, and a dusky bulla has appeared. Which of the following is the most appropriate management?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Emergency surgical debridement with antibiotic therapy"
+        },
+        {
+          "label": "B",
+          "text": "Incision and drainage with iodoform gauze packing"
+        },
+        {
+          "label": "C",
+          "text": "Intravenous antibiotics with reassessment in 48 hours"
+        },
+        {
+          "label": "D",
+          "text": "Intravenous immunoglobulin with high-dose aspirin"
+        },
+        {
+          "label": "E",
+          "text": "Topical mupirocin with dilute bleach baths"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": {
+        "summary": "Necrotizing fasciitis requires early surgical debridement plus antibiotics; earlier surgery means better survival.",
+        "whyCorrect": "Pain out of proportion to the exam, edema extending beyond ill-defined erythema, crepitus and bullae after surgery in a diabetic patient indicate necrotizing fasciitis. Treatment is surgical debridement combined with antibiotics, often with multiple trips to the operating room; the earlier the surgery, the better, and prompt treatment gives survival near 80%.",
+        "whyWrongByChoice": {
+          "B": "Incision and drainage treats an abscess; it does not remove the spreading necrotic fascia.",
+          "C": "Antibiotics alone and delay are dangerous; rapid progression can cause limb loss or death.",
+          "D": "IVIG with aspirin is the treatment for Kawasaki disease.",
+          "E": "Mupirocin and bleach baths address staphylococcal colonization, not a necrotizing infection."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "necrotizing fasciitis",
+        "management",
+        "surgical debridement"
+      ],
+      "topicId": "bacterial-infections-of-the-skin-and-soft-tissue",
+      "topicName": "Bacterial Infections of the Skin and Soft Tissue",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mk56-008",
+      "stem": "A 23-year-old man sustains a crush injury to his thigh in a farm accident. Two days later he has fever and severe muscle pain at the wound, the overlying skin is dark purple with large bullae, and palpation feels like crunching bubble wrap. A radiograph shows air spaces within the soft tissue. The major virulence factor of the responsible organism acts by which mechanism?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Adenylate cyclase activity that causes tissue edema"
+        },
+        {
+          "label": "B",
+          "text": "Cleavage of desmoglein-1 between keratinocytes"
+        },
+        {
+          "label": "C",
+          "text": "Phospholipase activity that disrupts cell membranes"
+        },
+        {
+          "label": "D",
+          "text": "Poly-D-glutamate capsule that blocks phagocytosis"
+        },
+        {
+          "label": "E",
+          "text": "Zinc metalloprotease activity that kills host cells"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "Gas gangrene (clostridial myonecrosis) is driven by C perfringens alpha toxin, a lecithinase (phospholipase C).",
+        "whyCorrect": "Crepitus, dark necrotic skin with bullae and gas on imaging after a wound that compromises blood supply indicate gas gangrene, usually from Clostridium perfringens. Its alpha toxin is a lecithinase (phospholipase C) that disrupts cell membranes, causing lysis, tissue damage and a blunted immune response.",
+        "whyWrongByChoice": {
+          "A": "Adenylate cyclase is the edema toxin of Bacillus anthracis.",
+          "B": "Desmoglein-1 cleavage is the action of S aureus exfoliative toxin.",
+          "D": "The poly-D-glutamate capsule belongs to B anthracis.",
+          "E": "A zinc metalloprotease is the lethal toxin of B anthracis."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "gas gangrene",
+        "Clostridium perfringens",
+        "alpha toxin"
+      ],
+      "topicId": "bacterial-infections-of-the-skin-and-soft-tissue",
+      "topicName": "Bacterial Infections of the Skin and Soft Tissue",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mk56-009",
+      "stem": "A 2-year-old girl has fever, irritability and tender skin. A diffuse red rash that started around her mouth and eyes now shows large, flaccid bullae, and gentle lateral pressure makes the superficial skin slide off. Her lips, conjunctivae and oral mucosa are normal. Which of the following is the most likely diagnosis?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Kawasaki disease"
+        },
+        {
+          "label": "B",
+          "text": "Non-bullous impetigo"
+        },
+        {
+          "label": "C",
+          "text": "Scarlet fever"
+        },
+        {
+          "label": "D",
+          "text": "Staphylococcal scalded skin syndrome"
+        },
+        {
+          "label": "E",
+          "text": "Toxic epidermal necrolysis"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "Widespread tender erythema with flaccid bullae, a positive Nikolsky sign and spared mucosa in a young child is SSSS.",
+        "whyCorrect": "Staphylococcal scalded skin syndrome results when exfoliative toxins A and B targeting desmoglein-1 become blood borne, causing widespread blistering and peeling that resembles a scald. It affects infants and young children, often in a peri-orificial distribution, with fever, skin tenderness and flaccid bullae with a positive Nikolsky sign. Unlike toxic epidermal necrolysis, mucous membranes are spared.",
+        "whyWrongByChoice": {
+          "A": "Kawasaki disease causes conjunctivitis, oral changes and extremity edema with periungual desquamation, not flaccid bullae with a Nikolsky sign.",
+          "B": "Non-bullous impetigo is a localized honey-crusted infection without widespread tender peeling.",
+          "C": "Scarlet fever causes a rough sandpaper rash with strawberry tongue and sore throat, not bullae.",
+          "E": "Toxic epidermal necrolysis involves the mucous membranes, which are spared here."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "staphylococcal scalded skin syndrome",
+        "differential"
+      ],
+      "topicId": "bacterial-infections-of-the-skin-and-soft-tissue",
+      "topicName": "Bacterial Infections of the Skin and Soft Tissue",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mk56-010",
+      "stem": "A 6-year-old boy has 2 days of fever and a sore throat. He now has a rough, red rash on his trunk that feels like fine sandpaper, and his tongue is bright red with prominent papillae. Which of the following is responsible for his rash?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Alpha toxin from Clostridium perfringens"
+        },
+        {
+          "label": "B",
+          "text": "Edema toxin from Bacillus anthracis"
+        },
+        {
+          "label": "C",
+          "text": "Erythrogenic toxin from group A Streptococcus"
+        },
+        {
+          "label": "D",
+          "text": "Exfoliative toxin from Staphylococcus aureus"
+        },
+        {
+          "label": "E",
+          "text": "Porphyrins from Corynebacterium minutissimum"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "Scarlet fever is caused by group A streptococcal erythrogenic toxin: sandpaper rash, sore throat, fever and strawberry tongue.",
+        "whyCorrect": "Scarlet fever is a toxin-mediated illness. Erythrogenic toxin, released by group A Streptococcus (the cause of strep throat), triggers a rough red rash, sore throat, fever and strawberry tongue. It is common in children and treated with antibiotics such as penicillin.",
+        "whyWrongByChoice": {
+          "A": "Clostridial alpha toxin destroys muscle in gas gangrene.",
+          "B": "Anthrax edema toxin produces the striking non-pitting edema around a black eschar.",
+          "D": "Exfoliative toxin causes bullae and peeling in bullous impetigo and SSSS.",
+          "E": "Porphyrins make erythrasma fluoresce coral-red under a Wood's lamp; they do not cause a rash."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "scarlet fever",
+        "erythrogenic toxin"
+      ],
+      "topicId": "bacterial-infections-of-the-skin-and-soft-tissue",
+      "topicName": "Bacterial Infections of the Skin and Soft Tissue",
+      "tier": "core"
+    },
+    {
+      "id": "mk56-011",
+      "stem": "A 27-year-old man has a 2-week non-itchy eruption of symmetric, copper-colored scaly papules on his trunk, palms and soles. He also has whitish patches on his buccal mucosa, patchy hair loss on the scalp, and generalized lymphadenopathy. He recalls a painless sore on his penis 2 months ago that healed without treatment. Which of the following is the most likely diagnosis?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Chancroid"
+        },
+        {
+          "label": "B",
+          "text": "Kawasaki disease"
+        },
+        {
+          "label": "C",
+          "text": "Lepromatous leprosy"
+        },
+        {
+          "label": "D",
+          "text": "Secondary syphilis"
+        },
+        {
+          "label": "E",
+          "text": "Tertiary syphilis"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "Secondary syphilis: a symmetric, non-pruritic, copper-colored papulosquamous eruption including the palms and soles, with mucous patches and moth-eaten alopecia.",
+        "whyCorrect": "Weeks to months after the painless chancre, Treponema pallidum disseminates. The classic finding is a symmetric, non-pruritic, copper-colored papulosquamous eruption involving the palms and soles, with mucous patches, condylomata lata, moth-eaten alopecia and systemic symptoms such as generalized lymphadenopathy.",
+        "whyWrongByChoice": {
+          "A": "Chancroid is a painful, soft, poorly defined genital ulcer without a later disseminated rash.",
+          "B": "Kawasaki disease affects young children with prolonged fever, conjunctivitis and coronary aneurysms.",
+          "C": "Lepromatous leprosy causes nodules and leonine facies with many acid-fast bacilli.",
+          "E": "Tertiary syphilis appears years to decades later with gummas, aortitis or neurosyphilis."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "secondary syphilis",
+        "Treponema pallidum"
+      ],
+      "topicId": "bacterial-infections-of-the-skin-and-soft-tissue",
+      "topicName": "Bacterial Infections of the Skin and Soft Tissue",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mk56-012",
+      "stem": "A 35-year-old spin-class instructor has had a fourth episode in a year of tender red pustules at hair follicles on her shaved inner thighs, each clearing with topical antibiotics. She changes and washes her clothes after workouts. A nasal culture grows Staphylococcus aureus while she is lesion-free. Which of the following is the most helpful next preventive measure?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Oral ciprofloxacin at each new flare"
+        },
+        {
+          "label": "B",
+          "text": "Shaving against the direction of growth"
+        },
+        {
+          "label": "C",
+          "text": "Twice-daily vinegar compresses"
+        },
+        {
+          "label": "D",
+          "text": "Wearing tighter compression shorts"
+        },
+        {
+          "label": "E",
+          "text": "Weekly dilute bleach baths"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "Recurrent staphylococcal skin infection suggests S aureus colonization; dilute bleach baths are a very helpful preventive measure.",
+        "whyCorrect": "Repeated staphylococcal infections suggest colonization, confirmed by culture; the nose is the most important site. Measures include intranasal mupirocin, washing with chlorhexidine or antiseptic cleanser, and dilute bleach baths (about 4 oz in a full bath, 15-minute soak), which are very helpful for people prone to Staph infection. Prolonged multi-drug antibiotics are reserved for when these fail.",
+        "whyWrongByChoice": {
+          "A": "Ciprofloxacin is used for pseudomonal folliculitis, not to prevent recurrent staphylococcal infection.",
+          "B": "Shaving should be done in the direction of hair growth with a clean, sharp blade to reduce irritation.",
+          "C": "Vinegar compresses are an option for pseudomonal hot tub folliculitis.",
+          "D": "Tight clothing such as cycling shorts increases the risk of folliculitis."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "staphylococcal colonization",
+        "prevention",
+        "bleach baths"
+      ],
+      "topicId": "bacterial-infections-of-the-skin-and-soft-tissue",
+      "topicName": "Bacterial Infections of the Skin and Soft Tissue",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mk57-001",
+      "stem": "Viruses can cause skin disease by several different mechanisms. Which of the following conditions results from a virus entering the skin directly from outside, rather than from virus circulating in the blood?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Erythema infectiosum"
+        },
+        {
+          "label": "B",
+          "text": "Measles"
+        },
+        {
+          "label": "C",
+          "text": "Roseola infantum"
+        },
+        {
+          "label": "D",
+          "text": "Rubella"
+        },
+        {
+          "label": "E",
+          "text": "Verruca vulgaris"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "Warts (HPV) are the model of viral skin infection by external entry; viral exanthems reflect viremia.",
+        "whyCorrect": "The lecture lists four mechanisms: external entry (warts), skin involvement during viremia (erythema infectiosum), reactivation from ganglionic neurons (HSV/VZV) and immune reactions to the virus (vasculitis). The common wart forms when HPV enters the skin and hijacks keratinocyte nuclear material, causing a local epidermal tumor.",
+        "whyWrongByChoice": {
+          "A": "Parvovirus B19 reaches the skin during viremia; the rash is a systemic, not externally inoculated, process.",
+          "B": "Measles is a systemic viral illness; its exanthem reflects viremia, not external entry into the skin.",
+          "C": "HHV-6/7 cause a systemic febrile illness whose rash follows viremia, not direct skin inoculation.",
+          "D": "Rubella is a systemic viral illness with a viremic exanthem, not a localized skin inoculation."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "mechanisms",
+        "HPV",
+        "verruca"
+      ],
+      "topicId": "viral-infections-of-the-skin-1-of-2",
+      "topicName": "Viral Infections of the Skin (1 of 2)",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mk57-002",
+      "stem": "A 3-year-old boy is started on amoxicillin for fever, rhinorrhea and ear pain. On day 4 of therapy he develops a symmetric eruption of pink macules and papules on the trunk and proximal arms. There are no wheals, no lip or facial swelling and no difficulty breathing. His vaccinations are up to date, and his mouth, palms and soles are clear. Which of the following is the most likely explanation and its implication?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Hand-foot-mouth disease; oral and acral vesicles will soon follow"
+        },
+        {
+          "label": "B",
+          "text": "IgE-mediated amoxicillin allergy; any rechallenge risks critical illness"
+        },
+        {
+          "label": "C",
+          "text": "Immune-mediated viral exanthem; amoxicillin can be rechallenged later"
+        },
+        {
+          "label": "D",
+          "text": "Measles infection; the rash will spread downward from the hairline"
+        },
+        {
+          "label": "E",
+          "text": "Urticarial drug reaction; amoxicillin must be permanently avoided"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "A non-urticarial rash a few days into amoxicillin during a viral illness is usually an immune reaction, and the drug may be rechallenged.",
+        "whyCorrect": "The lecture stresses that new rashes in a viral illness after an antibiotic such as amoxicillin, so long as they are not urticarial, are more often immune reactions than allergic ones. It is safe to rechallenge with the antibiotic at a later date. True allergy is urticaria and/or swelling or breathing difficulty within hours.",
+        "whyWrongByChoice": {
+          "A": "The mouth, palms and soles are clear, and the lesions are macules and papules, not oval vesicles.",
+          "B": "True allergy presents within hours as urticaria, swelling or breathing difficulty, none of which is present here.",
+          "D": "He is vaccinated and the eruption began on the trunk, not at the hairline and behind the ears.",
+          "E": "There are no wheals; a non-urticarial eruption days into therapy is not urticaria."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "viral exanthem",
+        "amoxicillin",
+        "drug reaction"
+      ],
+      "topicId": "viral-infections-of-the-skin-1-of-2",
+      "topicName": "Viral Infections of the Skin (1 of 2)",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mk57-003",
+      "stem": "A 12-year-old girl has a painful, rough, thickened papule on the ball of her foot. It is more tender when squeezed from side to side than when pressed straight down. Which HPV subtype most likely caused this lesion?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "HPV type 1"
+        },
+        {
+          "label": "B",
+          "text": "HPV types 2 and 4"
+        },
+        {
+          "label": "C",
+          "text": "HPV types 3, 10 and 28"
+        },
+        {
+          "label": "D",
+          "text": "HPV types 6 and 11"
+        },
+        {
+          "label": "E",
+          "text": "HPV types 16 and 18"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": {
+        "summary": "The plantar wart (verruca plantaris) is caused by HPV type 1.",
+        "whyCorrect": "Plantar warts can be painful, and pain with lateral (shear) pressure distinguishes a wart from a corn, which hurts with direct downward pressure. The lecture pairs verruca plantaris with HPV subtype 1.",
+        "whyWrongByChoice": {
+          "B": "These cause verruca vulgaris, the common wart.",
+          "C": "These cause verruca plana, the flat wart.",
+          "D": "These cause condyloma acuminatum (genital warts).",
+          "E": "These are the carcinogenic subtypes linked to cervical and oral cancer."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "HPV",
+        "plantar wart",
+        "subtypes"
+      ],
+      "topicId": "viral-infections-of-the-skin-1-of-2",
+      "topicName": "Viral Infections of the Skin (1 of 2)",
+      "tier": "core"
+    },
+    {
+      "id": "mk57-004",
+      "stem": "A 5-year-old boy with atopic dermatitis has about 20 shiny, pearly, 2- to 4-mm papules, each with a central depression, in his antecubital and popliteal fossae. His sister has similar lesions. To which virus family does the causative agent belong?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Herpesviridae"
+        },
+        {
+          "label": "B",
+          "text": "Papillomaviridae"
+        },
+        {
+          "label": "C",
+          "text": "Parvoviridae"
+        },
+        {
+          "label": "D",
+          "text": "Picornaviridae"
+        },
+        {
+          "label": "E",
+          "text": "Poxviridae"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "Pearly umbilicated papules in a child, more common with eczema, are molluscum contagiosum, a poxvirus.",
+        "whyCorrect": "Molluscum contagiosum is caused by double-stranded DNA viruses of the Poxviridae family. It is seen mostly in children aged 3-7 years, spreads by skin contact, fomites and auto-inoculation, and children with eczema are more susceptible. Antecubital and popliteal fossae are common sites.",
+        "whyWrongByChoice": {
+          "A": "HHV-6 and HHV-7 (Herpesviridae) cause roseola, a febrile illness with a blanching macular rash.",
+          "B": "Papillomaviruses cause warts, which are flesh-colored verrucous papules, not pearly umbilicated papules.",
+          "C": "Parvovirus B19 causes erythema infectiosum with slapped cheeks and a lacy rash.",
+          "D": "Picornaviruses (coxsackievirus) cause hand-foot-mouth disease with oral and acral vesicles."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "molluscum contagiosum",
+        "poxvirus"
+      ],
+      "topicId": "viral-infections-of-the-skin-1-of-2",
+      "topicName": "Viral Infections of the Skin (1 of 2)",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mk57-005",
+      "stem": "An unvaccinated 6-year-old boy has 3 days of fever, cough, runny nose and red, watery eyes. Examination shows several tiny white spots on the buccal mucosa. No rash is present yet. When his rash appears, it will most likely do which of the following?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Begin as oval vesicles on the hands, feet and oral mucosa"
+        },
+        {
+          "label": "B",
+          "text": "Begin as red cheeks, followed by a lacy rash on the limbs"
+        },
+        {
+          "label": "C",
+          "text": "Begin behind the ears and at the hairline, then spread down"
+        },
+        {
+          "label": "D",
+          "text": "Begin on the face, spread downward and fade within 3 days"
+        },
+        {
+          "label": "E",
+          "text": "Begin on the neck and trunk just after the fever breaks"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "Measles (Koplik spots after fever, cough, coryza and conjunctivitis) produces a rash that starts at the hairline and behind the ears and spreads downward.",
+        "whyCorrect": "Measles begins 10-14 days after exposure with fever, cough, runny nose and red watery eyes. Koplik spots, 1-2 mm white spots in the oral cavity, precede the rash. The rash is erythematous, macular and papular, starts around the hairline and behind the ears, spreads downward over the whole body and lasts about 7 days.",
+        "whyWrongByChoice": {
+          "A": "This describes hand-foot-mouth disease.",
+          "B": "This is erythema infectiosum (parvovirus B19).",
+          "D": "This is the course of rubella, which lacks this prodrome and oral spots.",
+          "E": "This describes roseola, whose rash follows defervescence."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "measles",
+        "Koplik spots",
+        "rash spread"
+      ],
+      "topicId": "viral-infections-of-the-skin-1-of-2",
+      "topicName": "Viral Infections of the Skin (1 of 2)",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mk57-006",
+      "stem": "A 6-year-old boy develops bright red cheeks and, a few days later, a lacelike rash on his arms and trunk. He feels well and is attending school. Which of the following household contacts is at greatest risk of a serious complication if infected with the same virus?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "His 3-year-old sister who received the MMR vaccine"
+        },
+        {
+          "label": "B",
+          "text": "His 70-year-old grandmother with hypertension"
+        },
+        {
+          "label": "C",
+          "text": "His 9-year-old brother with atopic dermatitis"
+        },
+        {
+          "label": "D",
+          "text": "His father, a healthy 38-year-old runner"
+        },
+        {
+          "label": "E",
+          "text": "His mother, who is 18 weeks pregnant"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "Parvovirus B19 (erythema infectiosum) can cause hydrops fetalis when a pregnant woman is infected.",
+        "whyCorrect": "Slapped cheeks followed by a reticulate rash on the trunk and limbs is erythema infectiosum (fifth disease) from parvovirus B19. Though mild in schoolchildren, infection in pregnancy can cause hydrops fetalis, abnormal fluid in at least two fetal compartments, which may lead to miscarriage.",
+        "whyWrongByChoice": {
+          "A": "Young children usually have mild disease; MMR status is irrelevant to parvovirus B19.",
+          "B": "Hypertension is not a risk factor the lecture links to severe parvovirus B19 disease.",
+          "C": "Eczema predisposes to molluscum and eczema coxsackium, not to serious parvovirus B19 complications.",
+          "D": "Adults may get a self-limited symmetric polyarthritis, but not a life-threatening complication."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "erythema infectiosum",
+        "parvovirus B19",
+        "hydrops fetalis",
+        "pregnancy"
+      ],
+      "topicId": "viral-infections-of-the-skin-1-of-2",
+      "topicName": "Viral Infections of the Skin (1 of 2)",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mk57-007",
+      "stem": "An 8-year-old boy with sickle cell disease has 2 days of pallor and fatigue that began a week after a mild illness with fever and sore throat. His hemoglobin has fallen sharply from baseline, and the reticulocyte count is nearly zero. Which of the following best explains this anemia?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Antibody-mediated destruction of circulating red cells"
+        },
+        {
+          "label": "B",
+          "text": "Immune-complex vasculitis causing blood loss"
+        },
+        {
+          "label": "C",
+          "text": "Marrow red cell precursors infected via globoside"
+        },
+        {
+          "label": "D",
+          "text": "Sequestration of sickled red cells in the spleen"
+        },
+        {
+          "label": "E",
+          "text": "Viral lysis of mature red cells in the circulation"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "Parvovirus B19 causes transient aplastic crisis in sickle cell disease by infecting erythroid progenitors through the P antigen (globoside).",
+        "whyCorrect": "Parvovirus B19 enters erythroid progenitor cells through the P antigen (globoside) and halts red cell production for about 7-10 days. With a 120-day red cell lifespan this barely matters, but sickle cells survive only 10-20 days, so hemoglobin drops abruptly. The hallmark is profound anemia with near-zero reticulocytes.",
+        "whyWrongByChoice": {
+          "A": "Hemolysis would raise, not abolish, the reticulocyte count.",
+          "B": "Vasculitis is an immune skin manifestation of viruses such as hepatitis B and C, not a cause of reticulocytopenia.",
+          "D": "Sequestration removes red cells peripherally; the marrow responds with reticulocytosis.",
+          "E": "Parvovirus B19 targets marrow precursors, not mature circulating red cells."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "parvovirus B19",
+        "aplastic crisis",
+        "sickle cell"
+      ],
+      "topicId": "viral-infections-of-the-skin-1-of-2",
+      "topicName": "Viral Infections of the Skin (1 of 2)",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mk57-008",
+      "stem": "A 14-month-old girl had 4 days of fever to 40.3 C (104.5 F), during which she had a brief generalized seizure. The fever resolved yesterday, and today a blanching, pink maculopapular rash appeared on her neck and trunk. She is now playful. Which virus is the most likely cause?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Coxsackievirus A16"
+        },
+        {
+          "label": "B",
+          "text": "Human herpesvirus 6"
+        },
+        {
+          "label": "C",
+          "text": "Measles virus"
+        },
+        {
+          "label": "D",
+          "text": "Parvovirus B19"
+        },
+        {
+          "label": "E",
+          "text": "Rubella virus"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "High fever for 3-5 days in an infant, then a sudden truncal rash as the fever breaks, is roseola (HHV-6/HHV-7).",
+        "whyCorrect": "Roseola infantum (exanthema subitum) is caused by HHV-6 and HHV-7 in children under 3. A high fever, sometimes above 40 C, lasts 3-5 days and is accompanied by febrile seizures in about 15%. After the fever subsides, a blanching macular or maculopapular rash suddenly appears on the neck and trunk.",
+        "whyWrongByChoice": {
+          "A": "Coxsackievirus A16 causes oral and acral vesicles in hand-foot-mouth disease.",
+          "C": "Measles rash appears with fever, cough and Koplik spots and starts at the hairline.",
+          "D": "Parvovirus B19 causes a mild prodrome and slapped cheeks in schoolchildren, not high fever then a truncal rash.",
+          "E": "Rubella causes mild or no fever with cervical lymph node swelling and a rash starting on the face."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "roseola",
+        "HHV-6",
+        "febrile seizure"
+      ],
+      "topicId": "viral-infections-of-the-skin-1-of-2",
+      "topicName": "Viral Infections of the Skin (1 of 2)",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mk57-009",
+      "stem": "A 6-year-old boy is seen 1 week after recovering from a coxsackievirus A16 infection with oral ulcers and lesions on his palms and soles that later peeled in thick sheets. His parents ask about delayed problems. Which of the following is most likely to appear 2-3 months from now?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Pinpoint-bleeding papules on the fingers"
+        },
+        {
+          "label": "B",
+          "text": "Proximal shedding of the fingernails"
+        },
+        {
+          "label": "C",
+          "text": "Reticulate rash flaring with sun exposure"
+        },
+        {
+          "label": "D",
+          "text": "Severe anemia with absent reticulocytes"
+        },
+        {
+          "label": "E",
+          "text": "Symmetric polyarthritis of the hands"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "Onychomadesis, proximal shedding of the nail, is a delayed (2-3 months) sequela of hand-foot-mouth disease.",
+        "whyCorrect": "Hand-foot-mouth disease (most often coxsackievirus A16) causes oval vesicles on the mouth, hands and feet that desquamate in thick sheets. The lecture lists onychomadesis, proximal shedding of the nail, as a delayed sequela appearing 2-3 months later.",
+        "whyWrongByChoice": {
+          "A": "Pinpoint bleeding when scraped is a feature of HPV warts.",
+          "C": "Relapsing lacy rash with heat, sun and exercise is a feature of erythema infectiosum.",
+          "D": "Transient aplastic crisis is a parvovirus B19 complication in sickle cell disease.",
+          "E": "Polyarthritis mimicking rheumatoid arthritis follows parvovirus B19 in adults."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "hand-foot-mouth disease",
+        "onychomadesis",
+        "coxsackievirus"
+      ],
+      "topicId": "viral-infections-of-the-skin-1-of-2",
+      "topicName": "Viral Infections of the Skin (1 of 2)",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mk57-010",
+      "stem": "A 42-year-old marathon runner has a painful, hard, 5-mm lesion over the second metatarsal head on the sole of her foot. Which of the following findings would favor an HPV infection rather than a clavus?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "A compact nodule of keratin that does not bleed"
+        },
+        {
+          "label": "B",
+          "text": "Location over a weight-bearing bony prominence"
+        },
+        {
+          "label": "C",
+          "text": "Pain with direct downward pressure on the lesion"
+        },
+        {
+          "label": "D",
+          "text": "Pearly surface with a central umbilication"
+        },
+        {
+          "label": "E",
+          "text": "Pinpoint bleeding after paring with a curette"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "Warts show pinpoint bleeding when scraped with a curette; corns do not bleed.",
+        "whyCorrect": "A corn (clavus) is a hard, painful, compact keratin nodule over a bony prominence and hurts with direct pressure. A wart hurts with lateral (shear) pressure, and when scraped with a curette shows pinpoint bleeding from its thrombosed capillaries; corns do not bleed when scraped.",
+        "whyWrongByChoice": {
+          "A": "A corn is a hard compact keratin nodule that does not bleed when scraped.",
+          "B": "Corns form where weight is unevenly distributed over a bony prominence.",
+          "C": "Pain with direct downward pressure is typical of a corn; a wart hurts more with lateral pressure.",
+          "D": "Pearly umbilicated papules are molluscum contagiosum, which spares the palms and soles."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "wart vs corn",
+        "plantar wart",
+        "clavus"
+      ],
+      "topicId": "viral-infections-of-the-skin-1-of-2",
+      "topicName": "Viral Infections of the Skin (1 of 2)",
+      "tier": "core"
+    },
+    {
+      "id": "mk57-011",
+      "stem": "An unvaccinated 19-year-old woman has low-grade fever and a pink rash that began on her face and spread downward over a day; by the third day it is fading. She also has painful wrists. Which additional finding would most strongly support this diagnosis over measles?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "A cough that persists for several weeks"
+        },
+        {
+          "label": "B",
+          "text": "Rash onset at the hairline behind the ears"
+        },
+        {
+          "label": "C",
+          "text": "Red, watery eyes with a runny nose"
+        },
+        {
+          "label": "D",
+          "text": "Swollen, tender cervical lymph nodes"
+        },
+        {
+          "label": "E",
+          "text": "Tiny white spots on the buccal mucosa"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "Rubella brings mild or no fever, swollen cervical lymph nodes, a 3-day face-to-body rash and transient arthritis in older patients.",
+        "whyCorrect": "Rubella (German measles) starts with mild to no fever and swollen cervical lymph nodes, then a milder rash that begins on the face, spreads downward and lasts only 3 days. Transient arthritis can occur in older children and adults. Measles instead has fever, cough, coryza, red eyes and Koplik spots and lasts about 7 days.",
+        "whyWrongByChoice": {
+          "A": "A cough lasting weeks is described for measles.",
+          "B": "This is the measles starting site; rubella starts on the face.",
+          "C": "Red watery eyes with runny nose and cough form the measles prodrome.",
+          "E": "Koplik spots are characteristic of measles, not rubella."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "rubella",
+        "measles",
+        "lymphadenopathy"
+      ],
+      "topicId": "viral-infections-of-the-skin-1-of-2",
+      "topicName": "Viral Infections of the Skin (1 of 2)",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mk57-012",
+      "stem": "An 8-year-old girl has a solitary, 5-mm, pearly papule with a central depression on the side of her neck. Because the diagnosis is uncertain, a shave biopsy is performed. Which finding on hematoxylin and eosin staining is most expected?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Basophilic intranuclear inclusions in keratinocytes"
+        },
+        {
+          "label": "B",
+          "text": "Compact keratin plug without viral change"
+        },
+        {
+          "label": "C",
+          "text": "Eosinophilic cytoplasmic inclusions in keratinocytes"
+        },
+        {
+          "label": "D",
+          "text": "Hyperkeratosis with thrombosed dermal capillaries"
+        },
+        {
+          "label": "E",
+          "text": "Koilocytes with pyknotic, hyperchromatic nuclei"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "Molluscum contagiosum shows eosinophilic cytoplasmic inclusions (molluscum or Henderson-Paterson bodies) in keratinocytes.",
+        "whyCorrect": "A pearly umbilicated papule is molluscum contagiosum. When biopsied, H&E shows keratinocytes with eosinophilic (pink-purple) cytoplasmic inclusion bodies, called molluscum bodies or Henderson-Paterson bodies.",
+        "whyWrongByChoice": {
+          "A": "The inclusions in this lesion are eosinophilic and cytoplasmic, not basophilic and intranuclear.",
+          "B": "A compact keratin nodule without viral change describes a corn.",
+          "D": "Hyperkeratosis and thrombosed capillaries describe a wart, not this lesion.",
+          "E": "Koilocytes in the upper epidermis are the hallmark of HPV warts."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "molluscum contagiosum",
+        "Henderson-Paterson bodies",
+        "histology"
+      ],
+      "topicId": "viral-infections-of-the-skin-1-of-2",
+      "topicName": "Viral Infections of the Skin (1 of 2)",
+      "tier": "core"
+    },
+    {
+      "id": "mk58-001",
+      "stem": "A 26-year-old woman has had three episodes this year of tingling followed by small painful blisters at exactly the same spot on her right upper lip. Each time, a tight cluster of vesicles on a red base breaks down into shallow erosions that heal in about 10 days. Which virus is most likely responsible?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Cytomegalovirus (HHV-5)"
+        },
+        {
+          "label": "B",
+          "text": "Epstein-Barr virus (HHV-4)"
+        },
+        {
+          "label": "C",
+          "text": "Herpes simplex virus type 1 (HHV-1)"
+        },
+        {
+          "label": "D",
+          "text": "Herpes simplex virus type 2 (HHV-2)"
+        },
+        {
+          "label": "E",
+          "text": "Varicella-zoster virus (HHV-3)"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "Recurrent grouped vesicles at the same spot on the lip (cold sores) are classically HSV-1.",
+        "whyCorrect": "HSV-1 has a greater affinity for the mouth and mostly causes cold sores on the lips, oral mucosa or face. Prodromal tingling, grouped (herpetiform) vesicles that become shallow erosions, and recurrence at the same site are the classic picture. HSV-2 mostly causes genital ulcers.",
+        "whyWrongByChoice": {
+          "A": "CMV is a human herpesvirus but does not cause recurrent cold sores.",
+          "B": "EBV is a human herpesvirus but is not the cause of recurrent grouped lip vesicles (cold sores).",
+          "D": "HSV-2 can cause oral lesions, but it has a greater affinity for the genitals; orolabial disease is mostly HSV-1.",
+          "E": "VZV reactivation causes a single painful dermatomal eruption and does not recur every few months on the lip."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "HSV-1",
+        "orolabial herpes",
+        "cold sore"
+      ],
+      "topicId": "viral-infections-of-the-skin-2-of-2",
+      "topicName": "Viral Infections of the Skin (2 of 2)",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mk58-002",
+      "stem": "A 30-year-old man has a cluster of painful shallow penile erosions that began as vesicles 2 days ago. The base of an erosion is scraped, smeared on a slide and stained. Which finding on this smear is most consistent with the suspected infection?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Budding yeast cells with long branching pseudohyphae"
+        },
+        {
+          "label": "B",
+          "text": "Eosinophil-rich inflammation with no viral cytopathic change"
+        },
+        {
+          "label": "C",
+          "text": "Gram-positive cocci in grape-like clusters among neutrophils"
+        },
+        {
+          "label": "D",
+          "text": "Large basophilic cytoplasmic inclusion bodies within keratinocytes"
+        },
+        {
+          "label": "E",
+          "text": "Multinucleated giant cells with eosinophilic intranuclear inclusions"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "A Tzanck smear in HSV shows multinucleated giant cells whose nuclei contain eosinophilic intranuclear inclusions with marginated chromatin.",
+        "whyCorrect": "HSV causes infected epithelial cells to become multinucleated giant cells. Each nucleus holds an eosinophilic intranuclear inclusion (viral material) that pushes the normal chromatin to the nuclear margins, with surrounding inflammation; all of this can be seen on a Tzanck smear from an ulcer. The smear does not distinguish HSV from VZV.",
+        "whyWrongByChoice": {
+          "A": "Yeast and pseudohyphae indicate candidiasis, not a herpesvirus infection.",
+          "B": "HSV produces a characteristic cytopathic effect: infected epithelial cells fuse into multinucleated giant cells.",
+          "C": "Clustered gram-positive cocci suggest staphylococcal infection, not the viral cytopathic effect of HSV.",
+          "D": "Herpes inclusions are intranuclear and eosinophilic, with chromatin pushed to the nuclear margins, not cytoplasmic."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "Tzanck smear",
+        "multinucleated giant cells",
+        "intranuclear inclusion"
+      ],
+      "topicId": "viral-infections-of-the-skin-2-of-2",
+      "topicName": "Viral Infections of the Skin (2 of 2)",
+      "tier": "core"
+    },
+    {
+      "id": "mk58-003",
+      "stem": "A 29-year-old man presents with genital lesions that first appeared 12 days ago. On examination they are now mostly crusted and re-epithelializing. A nucleic acid amplification test (PCR) of a swab from one lesion is negative. Which statement best explains why herpes has not been excluded?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "PCR cannot distinguish HSV-1 from HSV-2 infection"
+        },
+        {
+          "label": "B",
+          "text": "PCR has poor specificity for herpes simplex virus"
+        },
+        {
+          "label": "C",
+          "text": "Test sensitivity declines as the lesions resolve"
+        },
+        {
+          "label": "D",
+          "text": "Viral DNA is detectable by NAAT only in serum"
+        },
+        {
+          "label": "E",
+          "text": "Virus is shed only before the vesicles appear"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "NAAT (PCR) is the best first test for genital herpes, but its sensitivity is highest early and declines as lesions heal.",
+        "whyCorrect": "PCR is the most widely used NAAT and the best first test for genital herpes: it is highly specific, rapid, and types HSV-1 versus HSV-2. Its sensitivity is highest in the early stages of disease and falls as lesions begin to heal, so a negative swab from crusted, healing lesions does not rule out HSV.",
+        "whyWrongByChoice": {
+          "A": "NAAT does distinguish HSV-1 from HSV-2, with a rapid turnaround; this would not explain a false negative.",
+          "B": "NAAT has great specificity; the issue with late lesions is sensitivity, not specificity.",
+          "D": "NAAT can be run on lesion scrapings, serum or fluid from the sores.",
+          "E": "Virus is present in active lesions, which is why early lesion sampling gives the highest yield."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "NAAT",
+        "PCR",
+        "genital herpes",
+        "test sensitivity"
+      ],
+      "topicId": "viral-infections-of-the-skin-2-of-2",
+      "topicName": "Viral Infections of the Skin (2 of 2)",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mk58-004",
+      "stem": "A 4-year-old boy with moderate to severe atopic eczema develops, over 2 days, dozens of uniform 2-4 mm punched-out erosions and umbilicated vesicles concentrated over his eczematous antecubital and neck skin. He is irritable but alert. His father had a cold sore last week. Which is the most appropriate management?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Oral cephalexin as the only therapy"
+        },
+        {
+          "label": "B",
+          "text": "Prompt treatment with oral acyclovir"
+        },
+        {
+          "label": "C",
+          "text": "Reassurance and emollients only"
+        },
+        {
+          "label": "D",
+          "text": "Stronger topical corticosteroid alone"
+        },
+        {
+          "label": "E",
+          "text": "Topical mupirocin and observation"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "Eczema herpeticum (HSV superinfection of eczema) must be treated aggressively with oral acyclovir (IV if complicated).",
+        "whyCorrect": "Eczema herpeticum is superinfection of pre-existing eczema with HSV, most often HSV-1, typically after exposure to someone with a cold sore. It shows numerous small 2-4 mm monomorphic umbilicated vesicles or erosions over the eczema. It must be treated aggressively with oral acyclovir, and intravenous acyclovir in complicated cases.",
+        "whyWrongByChoice": {
+          "A": "The monomorphic umbilicated vesicles after cold-sore exposure point to HSV, which an antibacterial does not treat.",
+          "C": "This complication requires aggressive antiviral therapy; reassurance alone is inappropriate.",
+          "D": "This is a viral superinfection of eczema; steroid escalation alone does not treat the HSV.",
+          "E": "Eczema herpeticum must be treated aggressively with an antiviral, not watched with a topical antibacterial."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "eczema herpeticum",
+        "HSV-1",
+        "acyclovir"
+      ],
+      "topicId": "viral-infections-of-the-skin-2-of-2",
+      "topicName": "Viral Infections of the Skin (2 of 2)",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mk58-005",
+      "stem": "A 31-year-old dental hygienist has 2 days of throbbing pain in the tip of her right index finger. Examination shows a cluster of small grouped vesicles on a red, swollen fingertip pad. There is no fluctuant collection at the nail fold. Which intervention should be avoided because it tends to make this condition worse?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Gloves during patient care"
+        },
+        {
+          "label": "B",
+          "text": "Incision and drainage"
+        },
+        {
+          "label": "C",
+          "text": "Oral analgesics"
+        },
+        {
+          "label": "D",
+          "text": "Oral valacyclovir"
+        },
+        {
+          "label": "E",
+          "text": "PCR of vesicle fluid"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "Herpetic whitlow should not be incised and drained; draining it worsens it.",
+        "whyCorrect": "Herpetic whitlow is HSV infection of a finger after digital exposure; dental hygienists are the classic at-risk profession, and grouping of vesicles gives away the diagnosis. Whitlow should not be incised and drained because that worsens it. This mistake happens when it is confused with paronychia, which does need drainage.",
+        "whyWrongByChoice": {
+          "A": "Glove use protects against digital exposure to HSV and does not worsen the lesion.",
+          "C": "Pain control is appropriate and does not worsen the lesion.",
+          "D": "An oral antiviral is appropriate for this HSV infection of the finger.",
+          "E": "NAAT of lesion fluid is a reasonable way to confirm HSV and does no harm."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "herpetic whitlow",
+        "paronychia",
+        "occupational"
+      ],
+      "topicId": "viral-infections-of-the-skin-2-of-2",
+      "topicName": "Viral Infections of the Skin (2 of 2)",
+      "tier": "core"
+    },
+    {
+      "id": "mk58-006",
+      "stem": "A 24-year-old man develops multiple round lesions on the palms, backs of the hands and soles. Each has a dusky center, a pale edematous middle ring and a bright red outer ring; a few lesions are present on the forearms. Which preceding infection most commonly triggers this eruption?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Epstein-Barr virus"
+        },
+        {
+          "label": "B",
+          "text": "Herpes simplex virus"
+        },
+        {
+          "label": "C",
+          "text": "Staphylococcus aureus"
+        },
+        {
+          "label": "D",
+          "text": "Streptococcus pyogenes"
+        },
+        {
+          "label": "E",
+          "text": "Varicella-zoster virus"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "Erythema multiforme, with three- or four-ringed target lesions on the hands and feet, is most commonly triggered by HSV.",
+        "whyCorrect": "Erythema multiforme is an immune reaction of the skin and mucous membranes most commonly caused by HSV infection. It begins 10-14 days after the infection and lasts 2-6 weeks, with three- or four-ringed target lesions on the hands and feet that may extend over the extremities and trunk.",
+        "whyWrongByChoice": {
+          "A": "EBV is not the most common cause of this immune reaction.",
+          "C": "Staph causes impetigo and cellulitis, not three-ringed target lesions on the hands and feet.",
+          "D": "Strep is relevant to secondary skin infection in chickenpox, not as the main trigger of target lesions.",
+          "E": "VZV is not described as the usual trigger of these target lesions; HSV is the most common cause."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "erythema multiforme",
+        "target lesions",
+        "HSV"
+      ],
+      "topicId": "viral-infections-of-the-skin-2-of-2",
+      "topicName": "Viral Infections of the Skin (2 of 2)",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mk58-007",
+      "stem": "A 28-year-old nurse who has never had varicella or its vaccine changes the dressing over a patient's vesicular rash confined to the left T5 band, touching the fluid-filled lesions without gloves. She did not otherwise share air space with the patient for long. Which statement about her risk is most accurate?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Chickenpox may follow her contact with the vesicle fluid"
+        },
+        {
+          "label": "B",
+          "text": "Illness may follow only from airborne spread of virus"
+        },
+        {
+          "label": "C",
+          "text": "Illness may follow only once those lesions have crusted"
+        },
+        {
+          "label": "D",
+          "text": "No illness can follow, because zoster is not contagious"
+        },
+        {
+          "label": "E",
+          "text": "Shingles may follow her contact with the vesicle fluid"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": {
+        "summary": "A susceptible contact of a shingles patient can catch chickenpox (not shingles), and only by direct contact with active lesions.",
+        "whyCorrect": "Close contacts of a patient with shingles are at risk of acquiring chickenpox, not shingles, especially if they never had chickenpox or its vaccine. Shingles comes only from reactivation of one's own latent virus. Shingles transmission is by direct skin contact with active lesions (not airborne), from rash onset until the lesions crust.",
+        "whyWrongByChoice": {
+          "B": "Unlike chickenpox, shingles is not spread through the air; it spreads by direct contact with active lesions.",
+          "C": "Shingles infectivity ends when the lesions crust; crusted lesions are no longer the risk.",
+          "D": "Active shingles lesions are contagious to susceptible people by direct contact.",
+          "E": "Shingles cannot be caught from another person; it arises only from one's own latent virus."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "herpes zoster",
+        "transmission",
+        "chickenpox"
+      ],
+      "topicId": "viral-infections-of-the-skin-2-of-2",
+      "topicName": "Viral Infections of the Skin (2 of 2)",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mk58-008",
+      "stem": "An unvaccinated 5-year-old boy has had an itchy rash for 3 days that began on his trunk and spread to his face and limbs. New lesions keep appearing; in a single area there are red macules, papules, clear vesicles on a red base resembling a dewdrop, and crusted lesions. Which is the most likely diagnosis?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Eczema herpeticum"
+        },
+        {
+          "label": "B",
+          "text": "Erythema multiforme"
+        },
+        {
+          "label": "C",
+          "text": "Herpes gladiatorum"
+        },
+        {
+          "label": "D",
+          "text": "Herpes zoster reactivation"
+        },
+        {
+          "label": "E",
+          "text": "Primary varicella infection"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "Chickenpox: an itchy rash starting on the trunk, in successive crops with all stages (macule, papule, dewdrop vesicle, crust) present at once.",
+        "whyCorrect": "Primary VZV infection (chickenpox) produces a widespread vesicular rash that usually starts on the trunk and spreads to the face and extremities in successive crops. Lesions progress from macules to papules to itchy vesicles ('dewdrop on a rose petal') and then crust, so all stages coexist. The diagnosis is clinical.",
+        "whyWrongByChoice": {
+          "A": "Eczema herpeticum is HSV superinfection over pre-existing eczema with monomorphic umbilicated vesicles.",
+          "B": "Erythema multiforme produces ringed target lesions on the hands and feet, not vesicles in all stages.",
+          "C": "Herpes gladiatorum is HSV spread by wrestling contact, producing grouped vesicles where skin was touched.",
+          "D": "Shingles is a painful eruption along a single dermatome, not a widespread itchy rash in successive crops."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "chickenpox",
+        "varicella",
+        "crops"
+      ],
+      "topicId": "viral-infections-of-the-skin-2-of-2",
+      "topicName": "Viral Infections of the Skin (2 of 2)",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mk58-009",
+      "stem": "A 72-year-old man has 2 days of burning pain over his left forehead and upper eyelid, now followed by grouped vesicles on a red, swollen base across the left forehead and scalp and a single vesicle on the tip of his nose. His vision is currently normal. In addition to antivirals, which is the most appropriate next step?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Dermatology follow-up visit in 2 weeks"
+        },
+        {
+          "label": "B",
+          "text": "Ophthalmology evaluation within 12-24 hours"
+        },
+        {
+          "label": "C",
+          "text": "Reassurance, since his vision is normal now"
+        },
+        {
+          "label": "D",
+          "text": "Routine eye examination at a 6-week visit"
+        },
+        {
+          "label": "E",
+          "text": "Viral culture before any other management"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "V1 zoster, especially with a nasal-tip vesicle (Hutchinson sign), needs ophthalmology within 12-24 hours.",
+        "whyCorrect": "Zoster of the V1 dermatome is an ophthalmological emergency, and these patients need to be seen by ophthalmology within 12-24 hours because corneal involvement can cause blindness. A vesicle on the tip of the nose (Hutchinson sign) indicates nasociliary branch involvement and strongly predicts eye complications. Treatment is aggressive, with topical and systemic antivirals and corticosteroids.",
+        "whyWrongByChoice": {
+          "A": "The eye risk, not the skin, drives urgency; ophthalmology is needed within a day.",
+          "C": "Normal vision now does not exclude eye involvement; a nasal-tip vesicle strongly predicts eye complications.",
+          "D": "Zoster of the V1 dermatome is an ophthalmologic emergency; waiting weeks risks corneal scarring and blindness.",
+          "E": "Diagnosis is clinical, and culture is slow; it should not delay urgent eye evaluation."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "ophthalmic zoster",
+        "Hutchinson sign",
+        "V1"
+      ],
+      "topicId": "viral-infections-of-the-skin-2-of-2",
+      "topicName": "Viral Infections of the Skin (2 of 2)",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mk58-010",
+      "stem": "A 61-year-old woman has painful vesicles in her right external ear canal and on the auricle, together with right-sided facial weakness, loss of taste over the front of her tongue, ringing in the right ear, vertigo and nausea. Reactivation of latent virus from which site best explains her findings?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Ciliary ganglion of cranial nerve III"
+        },
+        {
+          "label": "B",
+          "text": "Dorsal root ganglion of spinal nerve C2"
+        },
+        {
+          "label": "C",
+          "text": "Geniculate ganglion of cranial nerve VII"
+        },
+        {
+          "label": "D",
+          "text": "Superior cervical sympathetic ganglion"
+        },
+        {
+          "label": "E",
+          "text": "Trigeminal ganglion of cranial nerve V"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "Ramsay-Hunt syndrome is zoster arising from the geniculate ganglion of the facial nerve.",
+        "whyCorrect": "When zoster arises from the geniculate ganglion of the facial nerve, Ramsay-Hunt syndrome results: painful vesicles around the ear, on the face or in the mouth, facial weakness or paralysis, ear pain, loss of taste on the anterior two-thirds of the tongue, tinnitus, hearing loss or hyperacusis, vertigo, nausea and vomiting.",
+        "whyWrongByChoice": {
+          "A": "This ganglion is not the source of the ear vesicles, facial palsy and taste loss described.",
+          "B": "A cervical dorsal root ganglion gives a neck or scalp dermatomal rash, not facial palsy with taste and hearing changes.",
+          "D": "A sympathetic ganglion does not explain a sensory vesicular eruption with facial palsy.",
+          "E": "Trigeminal zoster affects the face in V1-V3 territory and does not explain facial paralysis, lost taste and auditory symptoms."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "Ramsay-Hunt syndrome",
+        "geniculate ganglion",
+        "facial nerve"
+      ],
+      "topicId": "viral-infections-of-the-skin-2-of-2",
+      "topicName": "Viral Infections of the Skin (2 of 2)",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mk58-011",
+      "stem": "A healthy 55-year-old woman's father had burning pain across a chest band for 7 months after an episode of shingles, even though he took valacyclovir promptly. She had varicella as a child and asks what measure has been shown to prevent this lasting pain. Which is the best answer?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Acyclovir at first sign of rash"
+        },
+        {
+          "label": "B",
+          "text": "Daily suppressive valacyclovir"
+        },
+        {
+          "label": "C",
+          "text": "Gabapentin started during prodrome"
+        },
+        {
+          "label": "D",
+          "text": "Varicella zoster immune globulin"
+        },
+        {
+          "label": "E",
+          "text": "Zoster vaccination"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "Only the zoster vaccine, not antiviral treatment, has been shown to prevent postherpetic neuralgia.",
+        "whyCorrect": "Postherpetic neuralgia is pain persisting beyond 90 days after shingles, and risk rises with age. Antivirals shorten the illness and the duration of pain, but only the vaccine has been shown to prevent PHN. The zoster vaccine is recommended for all immunocompetent adults over 50, regardless of chickenpox history.",
+        "whyWrongByChoice": {
+          "A": "Antivirals shorten illness and pain duration in shingles but have not been shown to prevent postherpetic neuralgia.",
+          "B": "Daily suppressive valacyclovir is used for genital herpes, not for preventing postherpetic neuralgia.",
+          "C": "Gabapentin treats established postherpetic neuralgia; it is not shown to prevent it.",
+          "D": "VZIG is post-exposure prophylaxis for susceptible high-risk people, not prevention of postherpetic neuralgia."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "postherpetic neuralgia",
+        "zoster vaccine",
+        "prevention"
+      ],
+      "topicId": "viral-infections-of-the-skin-2-of-2",
+      "topicName": "Viral Infections of the Skin (2 of 2)",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mk58-012",
+      "stem": "A 27-year-old woman at 39 weeks' gestation presents in labor. Examination shows active, painful grouped vesicles and erosions on her vulva. Which delivery approach is usually recommended?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Cesarean delivery"
+        },
+        {
+          "label": "B",
+          "text": "Delay until the lesions crust"
+        },
+        {
+          "label": "C",
+          "text": "Forceps-assisted vaginal delivery"
+        },
+        {
+          "label": "D",
+          "text": "Induced vaginal delivery now"
+        },
+        {
+          "label": "E",
+          "text": "Vaginal delivery after a swab"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": {
+        "summary": "Cesarean delivery is usually recommended for women with active genital herpes lesions at delivery.",
+        "whyCorrect": "Genital herpes passes to the newborn mainly during vaginal delivery (much less often across the placenta). Transvaginal infection can cause neonatal eye infection and serious disseminated disease, including neurologic damage and lung, liver and kidney disease. Cesarean delivery is usually recommended for women with active genital lesions.",
+        "whyWrongByChoice": {
+          "B": "Labor is already underway; the usual recommendation with active lesions is cesarean delivery.",
+          "C": "Vaginal passage through active lesions exposes the newborn to HSV, risking eye and disseminated disease.",
+          "D": "Any vaginal delivery with active lesions risks neonatal herpes.",
+          "E": "Swabbing does not remove the risk of transvaginal infection during passage."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "neonatal herpes",
+        "cesarean",
+        "pregnancy"
+      ],
+      "topicId": "viral-infections-of-the-skin-2-of-2",
+      "topicName": "Viral Infections of the Skin (2 of 2)",
+      "tier": "core"
+    }
+  ]
+}
