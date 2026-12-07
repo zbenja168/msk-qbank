@@ -808,6 +808,194 @@
         "picture"
       ],
       "source": "authored/msk-qbank/brick_59.json"
+    },
+    {
+      "id": "mskpic-59-06",
+      "topicId": "cutaneous-manifestations-of-internal-disease",
+      "topicName": "Cutaneous Manifestations of Internal Disease",
+      "stem": "A 70-year-old man has had fever and these painful facial lesions for 4 days. His leukocyte count is 19,000/mm3. Cultures of blood and of pus from the lesions are negative. Which is the most appropriate treatment?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Incision and drainage"
+        },
+        {
+          "label": "B",
+          "text": "Intravenous vancomycin"
+        },
+        {
+          "label": "C",
+          "text": "Oral acyclovir"
+        },
+        {
+          "label": "D",
+          "text": "Oral prednisone"
+        },
+        {
+          "label": "E",
+          "text": "Topical mupirocin"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "Bright red-violaceous, juicy plaques with a pustular, crusted look on the face, with fever, neutrophilia and negative cultures, are Sweet syndrome (acute febrile neutrophilic dermatosis).",
+        "whyCorrect": "Sweet syndrome is caused by neutrophil infiltration of the skin and often looks infected, but cultures are negative. It can follow infection or vaccination and is associated with hematologic neoplasms (leukemia, myelodysplastic syndrome), IBD and drugs. It responds very well to systemic corticosteroids.",
+        "whyWrongByChoice": {
+          "A": "The lesions are sterile neutrophilic plaques, not abscesses; drainage does not treat them.",
+          "B": "Cultures are negative; this condition mimics infection but does not respond to antibiotics.",
+          "C": "These are not grouped herpetic vesicles, and there is no viral cause to treat.",
+          "E": "Mupirocin treats localized impetigo; it has no role in a sterile neutrophilic dermatosis."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "mskpic-59-06.jpg",
+      "tags": [
+        "picture"
+      ],
+      "source": "authored/msk-qbank/brick_59.json"
+    },
+    {
+      "id": "mskpic-59-07",
+      "topicId": "cutaneous-manifestations-of-internal-disease",
+      "topicName": "Cutaneous Manifestations of Internal Disease",
+      "stem": "A 66-year-old man who has smoked for 40 years has had this itchy rash on his trunk for 1 month. Which evaluation is most important?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Chest CT"
+        },
+        {
+          "label": "B",
+          "text": "Fasting lipid panel"
+        },
+        {
+          "label": "C",
+          "text": "Hemoglobin A1c"
+        },
+        {
+          "label": "D",
+          "text": "Potassium hydroxide preparation"
+        },
+        {
+          "label": "E",
+          "text": "Thyroid-stimulating hormone"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": {
+        "summary": "Concentric, whorled, wood-grain bands of erythema covering the trunk are erythema gyratum repens, a paraneoplastic eruption most often signaling an underlying lung cancer.",
+        "whyCorrect": "Erythema gyratum repens is a rare annular, serpiginous and whirling eruption in patients with an underlying malignancy, especially lung cancer and other solid tumors. It arises by an immune mechanism and resolves when the cancer is treated, so the priority is to search for the tumor.",
+        "whyWrongByChoice": {
+          "B": "Lipid testing suits eruptive xanthomas (yellow papules) or tendinous xanthomas, not migrating concentric bands.",
+          "C": "Diabetes screening suits necrobiosis lipoidica, a yellow-brown atrophic shin plaque.",
+          "D": "KOH is for annular tinea; these concentric wood-grain bands over the whole trunk are paraneoplastic.",
+          "E": "Thyroid testing suits pretibial myxedema (thick shin plaques in Graves disease), not this eruption."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "mskpic-59-07.jpg",
+      "tags": [
+        "picture"
+      ],
+      "source": "authored/msk-qbank/brick_59.json"
+    },
+    {
+      "id": "mskpic-59-08",
+      "topicId": "cutaneous-manifestations-of-internal-disease",
+      "topicName": "Cutaneous Manifestations of Internal Disease",
+      "stem": "A 48-year-old woman wants these eyelid lesions removed. Her fasting lipid panel is normal. Which treatment is most likely to clear them?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Fenofibrate"
+        },
+        {
+          "label": "B",
+          "text": "High-intensity statin"
+        },
+        {
+          "label": "C",
+          "text": "Oral isotretinoin"
+        },
+        {
+          "label": "D",
+          "text": "Surgical excision"
+        },
+        {
+          "label": "E",
+          "text": "Topical corticosteroid"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "Soft, flat, yellow plaques on the upper and lower eyelids are xanthelasma, collections of lipid-laden histiocytes.",
+        "whyCorrect": "About half of patients with xanthelasma have normal cholesterol and no lipid disorder. Managing an underlying lipid disorder treats xanthomas, but xanthelasmas do not improve with cholesterol-lowering medication; they can be surgically excised.",
+        "whyWrongByChoice": {
+          "A": "Lowering lipids treats xanthomas tied to a lipid disorder, but xanthelasmas do not respond to lipid-lowering drugs.",
+          "B": "Xanthelasmas do not improve with cholesterol-lowering medications.",
+          "C": "Isotretinoin treats acne and recalcitrant flat warts, not lipid deposits.",
+          "E": "These are lipid-laden histiocyte deposits, not inflammation; steroids do not remove them."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "mskpic-59-08.jpg",
+      "tags": [
+        "picture"
+      ],
+      "source": "authored/msk-qbank/brick_59.json"
+    },
+    {
+      "id": "mskpic-59-09",
+      "topicId": "cutaneous-manifestations-of-internal-disease",
+      "topicName": "Cutaneous Manifestations of Internal Disease",
+      "stem": "A 74-year-old woman has had this wound on her lower leg for 5 months. Which measure most directly promotes healing?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Arterial revascularization"
+        },
+        {
+          "label": "B",
+          "text": "Compression stockings"
+        },
+        {
+          "label": "C",
+          "text": "Offloading with a contact cast"
+        },
+        {
+          "label": "D",
+          "text": "Oral doxycycline"
+        },
+        {
+          "label": "E",
+          "text": "Systemic corticosteroids"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "A shallow, irregularly bordered ulcer above the medial ankle surrounded by hyperpigmented, sclerotic skin is a venous stasis ulcer.",
+        "whyCorrect": "Venous ulcers are painless, shallow, irregular, and on the medial ankle and lower leg, with surrounding edema, sclerosis, hemosiderin hyperpigmentation and varicose veins. Doppler shows venous insufficiency. Treatment improves venous outflow, chiefly with compression stockings.",
+        "whyWrongByChoice": {
+          "A": "Revascularization treats arterial ulcers: painful, punched-out lesions on the toes or feet with absent pulses.",
+          "C": "Offloading treats diabetic neuropathic ulcers over pressure points on the sole.",
+          "D": "Antibiotics treat secondary infection; they do not correct the venous hypertension that drives this ulcer.",
+          "E": "Steroids treat pyoderma gangrenosum, an undermined violaceous ulcer; here they would impair healing."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "mskpic-59-09.jpg",
+      "tags": [
+        "picture"
+      ],
+      "source": "authored/msk-qbank/brick_59.json"
     }
   ]
 }

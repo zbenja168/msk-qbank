@@ -808,6 +808,147 @@
       "source": "authored/msk-qbank/brick_56.json"
     },
     {
+      "id": "mskpic-56-06",
+      "topicId": "bacterial-infections-of-the-skin-and-soft-tissue",
+      "topicName": "Bacterial Infections of the Skin and Soft Tissue",
+      "stem": "A 45-year-old man who works with livestock has had this painless lesion on his face for 10 days. Which organism is the most likely cause?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Bacillus anthracis"
+        },
+        {
+          "label": "B",
+          "text": "Francisella tularensis"
+        },
+        {
+          "label": "C",
+          "text": "Pseudomonas aeruginosa"
+        },
+        {
+          "label": "D",
+          "text": "Staphylococcus aureus"
+        },
+        {
+          "label": "E",
+          "text": "Streptococcus pyogenes"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": {
+        "summary": "A central black eschar ringed by erythema and edema, which began as a painless papule in someone exposed to livestock, is cutaneous anthrax caused by Bacillus anthracis.",
+        "whyCorrect": "The lesion evolves papule, vesicle, ulcer, then black eschar with striking non-pitting edema. B anthracis is a spore-forming, gram-positive 'boxcar' rod with a poly-D-glutamate capsule, edema toxin (adenylate cyclase) and lethal toxin. Treat with ciprofloxacin or doxycycline; incision and drainage can make it worse.",
+        "whyWrongByChoice": {
+          "B": "Tularemia gives an ulcer at the site of a tick bite or rabbit handling with tender regional nodes, not a painless black eschar with massive edema.",
+          "C": "Ecthyma gangrenosum is a necrotic black ulcer in a neutropenic or septic patient, not a painless eschar in a healthy animal handler.",
+          "D": "S aureus causes painful, fluctuant abscesses and furuncles that need drainage, not a dry painless black eschar.",
+          "E": "S pyogenes causes erysipelas and cellulitis: painful, spreading, sharply or poorly demarcated erythema without a central black eschar."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "mskpic-56-06.jpg",
+      "tags": [
+        "picture"
+      ],
+      "source": "authored/msk-qbank/brick_56.json"
+    },
+    {
+      "id": "mskpic-56-08",
+      "topicId": "bacterial-infections-of-the-skin-and-soft-tissue",
+      "topicName": "Bacterial Infections of the Skin and Soft Tissue",
+      "stem": "A 3-year-old boy has had a fever for 6 days. He is shown. Without treatment, he is at greatest risk for which complication?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Coronary artery aneurysm"
+        },
+        {
+          "label": "B",
+          "text": "Glomerulonephritis"
+        },
+        {
+          "label": "C",
+          "text": "Mitral stenosis"
+        },
+        {
+          "label": "D",
+          "text": "Sensorineural hearing loss"
+        },
+        {
+          "label": "E",
+          "text": "Splenic rupture"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": {
+        "summary": "Prolonged fever in a young child with bilateral non-exudative conjunctival injection, red cracked lips, erythema and edema of the palms and a polymorphous truncal rash is Kawasaki disease.",
+        "whyCorrect": "Diagnosis needs 5 days of fever plus 4 of 5 features: bilateral non-exudative conjunctivitis, oral changes, polymorphous rash, cervical lymphadenopathy, and extremity edema followed by periungual desquamation. Coronary artery aneurysms are the feared complication; IVIG with aspirin within 10 days sharply reduces that risk.",
+        "whyWrongByChoice": {
+          "B": "Post-streptococcal glomerulonephritis follows strep pharyngitis or impetigo; it is not the feared complication of this illness.",
+          "C": "Mitral stenosis is a late result of rheumatic fever after streptococcal infection, not of this vasculitis.",
+          "D": "Sensorineural hearing loss is classic for congenital rubella or CMV, not this illness.",
+          "E": "Splenic rupture is the feared complication of infectious mononucleosis (EBV), not this illness."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "mskpic-56-08.jpg",
+      "tags": [
+        "picture"
+      ],
+      "source": "authored/msk-qbank/brick_56.json"
+    },
+    {
+      "id": "mskpic-56-09",
+      "topicId": "bacterial-infections-of-the-skin-and-soft-tissue",
+      "topicName": "Bacterial Infections of the Skin and Soft Tissue",
+      "stem": "A 35-year-old man who grew up in rural northern India has had numbness of both hands for 2 years. He is shown. Which best describes his immune response to the causative organism?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "IgE-mediated response with eosinophilia"
+        },
+        {
+          "label": "B",
+          "text": "Immune complex vasculitis with low complement"
+        },
+        {
+          "label": "C",
+          "text": "Neutrophil-predominant response with abscesses"
+        },
+        {
+          "label": "D",
+          "text": "Strong Th1 response with few bacilli"
+        },
+        {
+          "label": "E",
+          "text": "Weak cell-mediated response with many bacilli"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "Diffuse nodular infiltration of the face with thickened skin (leonine facies) plus peripheral nerve involvement is lepromatous leprosy, caused by Mycobacterium leprae.",
+        "whyCorrect": "Host immunity sets the leprosy spectrum. Lepromatous disease reflects weak cell-mediated immunity, so acid-fast bacilli are abundant and lesions are widespread nodules with leonine facies. M leprae targets skin and Schwann cells. Treat with WHO multidrug therapy: rifampicin, dapsone and clofazimine.",
+        "whyWrongByChoice": {
+          "A": "IgE and eosinophils dominate helminth infections and allergy, not mycobacterial disease.",
+          "B": "Immune complex vasculitis gives palpable purpura, not a diffuse nodular infiltration of the face.",
+          "C": "Neutrophilic abscesses are typical of pyogenic bacteria such as S aureus, not M leprae.",
+          "D": "A strong Th1 response with sparse bacilli is tuberculoid leprosy: a few anesthetic hypopigmented plaques, not diffuse nodules and facial infiltration."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "mskpic-56-09.jpg",
+      "tags": [
+        "picture"
+      ],
+      "source": "authored/msk-qbank/brick_56.json"
+    },
+    {
       "id": "mk57-001",
       "stem": "Viruses can cause skin disease by several different mechanisms. Which of the following conditions results from a virus entering the skin directly from outside, rather than from virus circulating in the blood?",
       "choices": [
@@ -1610,6 +1751,100 @@
       "tier": "core",
       "hy": true,
       "imageRef": "mskpic-57-05.jpg",
+      "tags": [
+        "picture"
+      ],
+      "source": "authored/msk-qbank/brick_57.json"
+    },
+    {
+      "id": "mskpic-57-06",
+      "topicId": "viral-infections-of-the-skin-1-of-2",
+      "topicName": "Viral Infections of the Skin (1 of 2)",
+      "stem": "A 29-year-old man has had fever and swollen lymph nodes for 4 days, followed by this rash. Which virus is the most likely cause?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Coxsackievirus A16"
+        },
+        {
+          "label": "B",
+          "text": "Herpes simplex virus 1"
+        },
+        {
+          "label": "C",
+          "text": "Molluscum contagiosum virus"
+        },
+        {
+          "label": "D",
+          "text": "Monkeypox virus"
+        },
+        {
+          "label": "E",
+          "text": "Varicella-zoster virus"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "Firm, deep-seated 2-4 mm papulopustules with central umbilication, scattered over the hand and forearm after a flu-like prodrome, are mpox, caused by the monkeypox virus.",
+        "whyCorrect": "Mpox is a zoonotic poxvirus spread by direct contact with lesions or close (including sexual) contact. Lesions can be on the hands, feet, chest, face, mouth or genitals; incubation is 3-17 days. There is a vaccine; treatment is supportive and most patients recover in a few weeks.",
+        "whyWrongByChoice": {
+          "A": "Hand-foot-and-mouth disease gives oval gray vesicles with a thin red halo on palms, soles and mouth, mostly in young children.",
+          "B": "HSV causes a single cluster of grouped vesicles on an erythematous base, not scattered umbilicated pustules over a whole limb.",
+          "C": "Molluscum gives small, firm, pearly, flesh-colored umbilicated papules without fever or lymphadenopathy.",
+          "E": "Chickenpox lesions are superficial 'dewdrop on a rose petal' vesicles in different stages, not firm deep-seated umbilicated pustules."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "mskpic-57-06.jpg",
+      "tags": [
+        "picture"
+      ],
+      "source": "authored/msk-qbank/brick_57.json"
+    },
+    {
+      "id": "mskpic-57-07",
+      "topicId": "viral-infections-of-the-skin-1-of-2",
+      "topicName": "Viral Infections of the Skin (1 of 2)",
+      "stem": "A 25-year-old runner has had this painful lesion on the sole of her foot for 3 months. Which HPV type most commonly causes it?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "HPV type 1"
+        },
+        {
+          "label": "B",
+          "text": "HPV type 2"
+        },
+        {
+          "label": "C",
+          "text": "HPV type 3"
+        },
+        {
+          "label": "D",
+          "text": "HPV type 6"
+        },
+        {
+          "label": "E",
+          "text": "HPV type 16"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": {
+        "summary": "Thick, rough, keratotic plaques on the weight-bearing sole, studded with tiny black dots (thrombosed capillaries) and interrupting the skin lines, are plantar warts (verruca plantaris), caused by HPV type 1.",
+        "whyCorrect": "Warts are benign proliferations of keratinocytes caused by HPV, a non-enveloped double-stranded DNA virus. Plantar warts hurt with lateral (shear) pressure and show pinpoint bleeding when pared, which separates them from corns, which hurt with direct pressure and do not bleed.",
+        "whyWrongByChoice": {
+          "B": "HPV 2 (with 4) is the classic cause of the common wart (verruca vulgaris) on the hands and fingers.",
+          "C": "HPV 3 (with 10 and 28) causes flat warts (verruca plana), small smooth flat-topped papules on the face and hands.",
+          "D": "HPV 6 (with 11) causes genital warts (condyloma acuminatum).",
+          "E": "HPV 16 is a high-risk type linked to cervical and anogenital squamous cell carcinoma, not plantar warts."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "mskpic-57-07.jpg",
       "tags": [
         "picture"
       ],
@@ -2419,6 +2654,194 @@
       "tier": "core",
       "hy": true,
       "imageRef": "mskpic-58-05.jpg",
+      "tags": [
+        "picture"
+      ],
+      "source": "authored/msk-qbank/brick_58.json"
+    },
+    {
+      "id": "mskpic-58-06",
+      "topicId": "viral-infections-of-the-skin-2-of-2",
+      "topicName": "Viral Infections of the Skin (2 of 2)",
+      "stem": "An unvaccinated 15-month-old boy has had a low-grade fever and this itchy rash for 2 days. Until when is he contagious?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Until 24 hours after starting acyclovir"
+        },
+        {
+          "label": "B",
+          "text": "Until 48 hours after the rash appears"
+        },
+        {
+          "label": "C",
+          "text": "Until 7 days after exposure"
+        },
+        {
+          "label": "D",
+          "text": "Until all lesions have crusted"
+        },
+        {
+          "label": "E",
+          "text": "Until the fever resolves"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "Scattered red papules and small 'dewdrop on a rose petal' vesicles in different stages on the face of an unvaccinated toddler are chickenpox (primary varicella-zoster virus infection).",
+        "whyCorrect": "Chickenpox lesions progress macule, papule, vesicle, crust, and new crops appear for 4-7 days, so all stages coexist. The child is infectious from 48 hours before the rash until all lesions have crusted. Healthy children get symptomatic care only.",
+        "whyWrongByChoice": {
+          "A": "Healthy young children are not routinely given acyclovir, and starting it does not end contagiousness.",
+          "B": "Infectivity begins 48 hours before the rash and lasts weeks, until every lesion has crusted.",
+          "C": "The incubation period alone is 10-21 days; infectivity is tied to lesion crusting, not a fixed time after exposure.",
+          "E": "Fever does not mark infectivity; the child stays contagious while any lesion is still uncrusted."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "mskpic-58-06.jpg",
+      "tags": [
+        "picture"
+      ],
+      "source": "authored/msk-qbank/brick_58.json"
+    },
+    {
+      "id": "mskpic-58-07",
+      "topicId": "viral-infections-of-the-skin-2-of-2",
+      "topicName": "Viral Infections of the Skin (2 of 2)",
+      "stem": "A 38-year-old man had severe pain in his right ear for 3 days and now cannot close his right eye. He is shown trying to close both eyes. Reactivation of latent virus in which ganglion caused this?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Dorsal root ganglion of C2"
+        },
+        {
+          "label": "B",
+          "text": "Geniculate ganglion"
+        },
+        {
+          "label": "C",
+          "text": "Spiral ganglion"
+        },
+        {
+          "label": "D",
+          "text": "Superior cervical ganglion"
+        },
+        {
+          "label": "E",
+          "text": "Trigeminal (Gasserian) ganglion"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "Vesicles and crusts on the right ear with ipsilateral facial paralysis (the right eye cannot close) are Ramsay-Hunt syndrome: herpes zoster arising from the geniculate ganglion of the facial nerve.",
+        "whyCorrect": "Ramsay-Hunt syndrome combines painful vesicles around the ear, face or mouth with facial weakness or paralysis, ear pain, loss of taste on the anterior two-thirds of the tongue, tinnitus, hearing loss or hyperacusis, and vertigo.",
+        "whyWrongByChoice": {
+          "A": "C2 zoster gives a band over the occiput and neck without facial paralysis.",
+          "C": "The spiral ganglion holds cochlear neurons; it is not the site of latency that produces ear vesicles with facial palsy.",
+          "D": "The superior cervical ganglion is sympathetic; its damage gives Horner syndrome, not facial paralysis with ear vesicles.",
+          "E": "Trigeminal zoster causes a painful rash in a V1, V2 or V3 dermatome, without facial nerve paralysis."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "mskpic-58-07.jpg",
+      "tags": [
+        "picture"
+      ],
+      "source": "authored/msk-qbank/brick_58.json"
+    },
+    {
+      "id": "mskpic-58-08",
+      "topicId": "viral-infections-of-the-skin-2-of-2",
+      "topicName": "Viral Infections of the Skin (2 of 2)",
+      "stem": "A 68-year-old man had burning pain over his right chest for 4 days before this rash appeared. Which measure would most likely have prevented this illness?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Avoiding children with chickenpox"
+        },
+        {
+          "label": "B",
+          "text": "Daily acyclovir prophylaxis"
+        },
+        {
+          "label": "C",
+          "text": "Early gabapentin for nerve pain"
+        },
+        {
+          "label": "D",
+          "text": "Varicella zoster immune globulin"
+        },
+        {
+          "label": "E",
+          "text": "Zoster vaccination after age 50"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "Painful grouped vesicles on an erythematous, edematous base in a band along a single thoracic dermatome are herpes zoster (shingles), reactivation of varicella-zoster virus latent in a dorsal root ganglion.",
+        "whyCorrect": "Shingles is most common in older adults and is preceded by dermatomal neuropathic pain. The zoster vaccine reduces the rate of shingles, lasts at least 7 years, and is recommended for all immunocompetent adults older than 50 regardless of chickenpox history.",
+        "whyWrongByChoice": {
+          "A": "Shingles comes from your own latent virus reactivating, not from exposure to another person.",
+          "B": "Antivirals shorten an attack and its pain, but daily prophylaxis is not used in healthy older adults; vaccination is the recommended prevention.",
+          "C": "Gabapentin treats the neuropathic pain of zoster and postherpetic neuralgia; it does not prevent the eruption.",
+          "D": "VZIG is post-exposure protection against primary chickenpox for immunocompromised or pregnant patients; it does not stop reactivation of latent virus."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "mskpic-58-08.jpg",
+      "tags": [
+        "picture"
+      ],
+      "source": "authored/msk-qbank/brick_58.json"
+    },
+    {
+      "id": "mskpic-58-09",
+      "topicId": "viral-infections-of-the-skin-2-of-2",
+      "topicName": "Viral Infections of the Skin (2 of 2)",
+      "stem": "A 72-year-old man receiving chemotherapy for lymphoma has had this rash for 2 days. Which is the most appropriate management?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Calamine lotion and antihistamines"
+        },
+        {
+          "label": "B",
+          "text": "Hospitalization and IV acyclovir"
+        },
+        {
+          "label": "C",
+          "text": "Oral valacyclovir as an outpatient"
+        },
+        {
+          "label": "D",
+          "text": "Topical acyclovir cream"
+        },
+        {
+          "label": "E",
+          "text": "Zoster vaccine now"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "An eroded, crusted zoster band on the upper abdomen and chest with innumerable scattered vesicles far outside that dermatome in an immunocompromised patient is disseminated herpes zoster.",
+        "whyCorrect": "Disseminated zoster (20 or more lesions outside the dermatome) occurs in older or immunocompromised patients, is potentially fatal, and can be complicated by hepatitis or encephalitis. These patients are hospitalized and given IV acyclovir.",
+        "whyWrongByChoice": {
+          "A": "Symptomatic care alone is for healthy children with chickenpox, not a potentially fatal disseminated zoster.",
+          "C": "Oral valacyclovir treats localized zoster in a healthy patient; this disseminated disease in an immunocompromised host needs IV therapy.",
+          "D": "Topical antivirals do not control a systemic, disseminated VZV infection.",
+          "E": "Vaccination prevents shingles; it does not treat active disseminated disease."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "mskpic-58-09.jpg",
       "tags": [
         "picture"
       ],
