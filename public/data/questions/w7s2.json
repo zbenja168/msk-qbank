@@ -573,6 +573,241 @@
       "topicName": "Cutaneous Manifestations of Internal Disease",
       "tier": "core",
       "hy": true
+    },
+    {
+      "id": "mskpic-59-01",
+      "topicId": "cutaneous-manifestations-of-internal-disease",
+      "topicName": "Cutaneous Manifestations of Internal Disease",
+      "stem": "A 38-year-old woman has this painful ulcer on her leg. Which underlying condition is most commonly associated with this lesion?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Chronic kidney disease"
+        },
+        {
+          "label": "B",
+          "text": "Diabetes mellitus"
+        },
+        {
+          "label": "C",
+          "text": "Hypertriglyceridemia"
+        },
+        {
+          "label": "D",
+          "text": "Sarcoidosis"
+        },
+        {
+          "label": "E",
+          "text": "Ulcerative colitis"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "A large ulcer with a moist, purulent base and a dusky, violaceous, undermined border is pyoderma gangrenosum, a neutrophilic dermatosis that mimics infection.",
+        "whyCorrect": "Inflammatory bowel disease, especially ulcerative colitis, is the most common association. Avoid surgical debridement (pathergy); treat with systemic steroids, cyclosporine or TNF inhibitors.",
+        "whyWrongByChoice": {
+          "A": "End-stage renal disease is associated with calciphylaxis.",
+          "B": "Diabetes is linked to necrobiosis lipoidica and neuropathic ulcers.",
+          "C": "Hypertriglyceridemia causes eruptive xanthomas.",
+          "D": "Sarcoidosis is associated with erythema nodosum."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "mskpic-59-01.jpg",
+      "tags": [
+        "picture"
+      ],
+      "source": "authored/msk-qbank/brick_59.json"
+    },
+    {
+      "id": "mskpic-59-02",
+      "topicId": "cutaneous-manifestations-of-internal-disease",
+      "topicName": "Cutaneous Manifestations of Internal Disease",
+      "stem": "A 25-year-old woman has had these tender lesions on both shins for 2 weeks. Which test is most appropriate to look for an underlying cause?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Antinuclear antibody"
+        },
+        {
+          "label": "B",
+          "text": "Chest x-ray"
+        },
+        {
+          "label": "C",
+          "text": "Fasting lipid panel"
+        },
+        {
+          "label": "D",
+          "text": "Hemoglobin A1c"
+        },
+        {
+          "label": "E",
+          "text": "Serum parathyroid hormone"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "Tender, ill-defined, bruise-like red nodules on both anterior lower legs are erythema nodosum, the prototype panniculitis.",
+        "whyCorrect": "Erythema nodosum is associated with streptococcal infection, sarcoidosis, coccidioidomycosis and IBD; work-up includes an ASO titer and a chest x-ray (with ACE level) for sarcoidosis.",
+        "whyWrongByChoice": {
+          "A": "ANA is a lupus screen; lupus is not a main association of this panniculitis.",
+          "C": "Lipids are checked for xanthomas.",
+          "D": "A1c is checked for necrobiosis lipoidica.",
+          "E": "PTH relates to calciphylaxis, not this condition."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "mskpic-59-02.jpg",
+      "tags": [
+        "picture"
+      ],
+      "source": "authored/msk-qbank/brick_59.json"
+    },
+    {
+      "id": "mskpic-59-03",
+      "topicId": "cutaneous-manifestations-of-internal-disease",
+      "topicName": "Cutaneous Manifestations of Internal Disease",
+      "stem": "This plaque has been slowly enlarging on the shin of a 45-year-old woman. Which underlying condition is most commonly associated with it?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Crohn disease"
+        },
+        {
+          "label": "B",
+          "text": "Diabetes mellitus"
+        },
+        {
+          "label": "C",
+          "text": "Familial hypertriglyceridemia"
+        },
+        {
+          "label": "D",
+          "text": "Graves disease"
+        },
+        {
+          "label": "E",
+          "text": "Lung cancer"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "A sharply bordered, yellow-red plaque on the shin with a shiny, atrophic center and visible telangiectasias is necrobiosis lipoidica.",
+        "whyCorrect": "Necrobiosis lipoidica affects patients with diabetes and prediabetes (though not always), and can ulcerate.",
+        "whyWrongByChoice": {
+          "A": "IBD is linked to erythema nodosum and pyoderma gangrenosum.",
+          "C": "This causes eruptive xanthomas, not an atrophic shin plaque.",
+          "D": "Graves disease causes pretibial myxedema: waxy, non-pitting plaques, not atrophic yellow plaques with telangiectasias.",
+          "E": "Lung cancer is linked to erythema gyratum repens."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "mskpic-59-03.jpg",
+      "tags": [
+        "picture"
+      ],
+      "source": "authored/msk-qbank/brick_59.json"
+    },
+    {
+      "id": "mskpic-59-04",
+      "topicId": "cutaneous-manifestations-of-internal-disease",
+      "topicName": "Cutaneous Manifestations of Internal Disease",
+      "stem": "These lesions appeared on a man's arm over several weeks. Which laboratory abnormality is most likely?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Elevated LDL cholesterol only"
+        },
+        {
+          "label": "B",
+          "text": "Elevated serum calcium"
+        },
+        {
+          "label": "C",
+          "text": "Elevated triglycerides"
+        },
+        {
+          "label": "D",
+          "text": "Elevated TSH"
+        },
+        {
+          "label": "E",
+          "text": "Low serum albumin"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "Crops of small yellow-orange papules on an extensor surface are eruptive xanthomas, collections of lipid-laden histiocytes.",
+        "whyCorrect": "Eruptive xanthomas are invariably associated with (familial) hypertriglyceridemia and resolve with triglyceride-lowering treatment.",
+        "whyWrongByChoice": {
+          "A": "Isolated high LDL gives tendinous xanthomas and xanthelasma, not eruptive papules.",
+          "B": "Hypercalcemia does not produce yellow papules.",
+          "D": "Hypothyroidism is not the classic cause of these lesions.",
+          "E": "Hypoalbuminemia does not cause xanthomas."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "mskpic-59-04.jpg",
+      "tags": [
+        "picture"
+      ],
+      "source": "authored/msk-qbank/brick_59.json"
+    },
+    {
+      "id": "mskpic-59-05",
+      "topicId": "cutaneous-manifestations-of-internal-disease",
+      "topicName": "Cutaneous Manifestations of Internal Disease",
+      "stem": "This lesion appears on the thigh of a hospitalized patient. Its shape implies which mechanism?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Capillary fragility from vitamin C deficiency"
+        },
+        {
+          "label": "B",
+          "text": "Dermal atrophy from chronic sun damage"
+        },
+        {
+          "label": "C",
+          "text": "Leukocytoclastic vasculitis of postcapillary venules"
+        },
+        {
+          "label": "D",
+          "text": "Occlusion of vessels by thrombus or embolus"
+        },
+        {
+          "label": "E",
+          "text": "Thrombocytopenia"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "Purpura with branching, angulated, stellate edges is retiform purpura, caused by occlusion of vessels with thrombotic or embolic material.",
+        "whyCorrect": "The differential includes antiphospholipid syndrome, cholesterol emboli, type I cryoglobulinemia, warfarin or heparin necrosis, necrotizing vasculitis and DIC.",
+        "whyWrongByChoice": {
+          "A": "Scurvy gives perifollicular hemorrhages and corkscrew hairs.",
+          "B": "Solar (senile) purpura gives flat bruises on sun-damaged forearms.",
+          "C": "Small-vessel vasculitis gives round, palpable purpura.",
+          "E": "Low platelets cause petechiae and round ecchymoses, not branching purpura."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "mskpic-59-05.jpg",
+      "tags": [
+        "picture"
+      ],
+      "source": "authored/msk-qbank/brick_59.json"
     }
   ]
 }

@@ -573,6 +573,241 @@
       "hy": true
     },
     {
+      "id": "mskpic-56-01",
+      "topicId": "bacterial-infections-of-the-skin-and-soft-tissue",
+      "topicName": "Bacterial Infections of the Skin and Soft Tissue",
+      "stem": "A 9-year-old boy has had these facial lesions for 4 days. His younger brother developed similar lesions yesterday. Which is the most likely diagnosis?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Eczema herpeticum"
+        },
+        {
+          "label": "B",
+          "text": "Erysipelas"
+        },
+        {
+          "label": "C",
+          "text": "Herpes labialis"
+        },
+        {
+          "label": "D",
+          "text": "Non-bullous impetigo"
+        },
+        {
+          "label": "E",
+          "text": "Seborrheic dermatitis"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "Golden, honey-colored crusts clustered around the nose and mouth of a child, spreading to a sibling, are classic non-bullous impetigo, a highly contagious infection of the epidermis.",
+        "whyCorrect": "Non-bullous impetigo is caused by Staphylococcus aureus or Streptococcus pyogenes (S. aureus alone causes the bullous form). The most concerning complication is post-infectious glomerulonephritis. Treat with wound care and topical mupirocin or retapamulin, or systemic antibiotics for widespread disease.",
+        "whyWrongByChoice": {
+          "A": "Eczema herpeticum shows clustered punched-out erosions on atopic skin, not thick honey-colored crusts.",
+          "B": "Erysipelas is a raised, sharply demarcated, bright red plaque of the dermis without crusting.",
+          "C": "Herpes labialis is a single cluster of grouped vesicles on the lip border.",
+          "E": "Seborrheic dermatitis has greasy yellow scale on red skin in the nasolabial folds and scalp, and is not contagious."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "mskpic-56-01.jpg",
+      "tags": [
+        "picture"
+      ],
+      "source": "authored/msk-qbank/brick_56.json"
+    },
+    {
+      "id": "mskpic-56-02",
+      "topicId": "bacterial-infections-of-the-skin-and-soft-tissue",
+      "topicName": "Bacterial Infections of the Skin and Soft Tissue",
+      "stem": "A 58-year-old man receiving induction chemotherapy for acute myeloid leukemia has fever and an absolute neutrophil count of 200/µL. This painless lesion appears on his thigh. Blood cultures are most likely to grow which organism?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Clostridium perfringens"
+        },
+        {
+          "label": "B",
+          "text": "Pseudomonas aeruginosa"
+        },
+        {
+          "label": "C",
+          "text": "Staphylococcus aureus"
+        },
+        {
+          "label": "D",
+          "text": "Streptococcus pyogenes"
+        },
+        {
+          "label": "E",
+          "text": "Vibrio vulnificus"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "A painless ulcer with a black necrotic center and a red halo in a neutropenic, bacteremic patient is ecthyma gangrenosum, the skin sign of Pseudomonas aeruginosa bacteremia.",
+        "whyCorrect": "It starts as a red macule, becomes a hemorrhagic bulla, then a painless ulcer with black eschar; perivascular bacterial invasion causes the necrosis. Molds (Aspergillus, Fusarium, Mucorales) can cause look-alike lesions in neutropenia.",
+        "whyWrongByChoice": {
+          "A": "C. perfringens causes gas gangrene: swollen, crepitant, bronze-to-purple skin over infected muscle, not a single discrete eschar.",
+          "C": "S. aureus bacteremia causes abscesses and endocarditis signs, not this necrotic eschar.",
+          "D": "S. pyogenes causes spreading erythema (cellulitis, erysipelas) or necrotizing fasciitis, not a focal punched-out eschar.",
+          "E": "V. vulnificus causes hemorrhagic bullae after seawater or raw oyster exposure, usually in liver disease."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "mskpic-56-02.jpg",
+      "tags": [
+        "picture"
+      ],
+      "source": "authored/msk-qbank/brick_56.json"
+    },
+    {
+      "id": "mskpic-56-03",
+      "topicId": "bacterial-infections-of-the-skin-and-soft-tissue",
+      "topicName": "Bacterial Infections of the Skin and Soft Tissue",
+      "stem": "A 52-year-old man with obesity and type 2 diabetes has an asymptomatic patch in his groin. It is examined in a darkened room as shown. Which organism is the most likely cause?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Candida albicans"
+        },
+        {
+          "label": "B",
+          "text": "Corynebacterium minutissimum"
+        },
+        {
+          "label": "C",
+          "text": "Malassezia furfur"
+        },
+        {
+          "label": "D",
+          "text": "Pseudomonas aeruginosa"
+        },
+        {
+          "label": "E",
+          "text": "Trichophyton rubrum"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "Coral-red fluorescence of a sharply bordered intertriginous patch under a Wood's lamp is erythrasma, caused by Corynebacterium minutissimum; the bacteria make porphyrins that fluoresce.",
+        "whyCorrect": "Erythrasma favors the groin, axillae, toe webs and inframammary folds, with risk factors of diabetes, obesity and humidity. Treat with topical erythromycin, clindamycin or azoles, or oral macrolides for extensive disease.",
+        "whyWrongByChoice": {
+          "A": "Intertriginous candidiasis is beefy red with satellite pustules and does not fluoresce coral-red.",
+          "C": "Malassezia (tinea versicolor) gives a yellow-green fluorescence, mainly on the trunk.",
+          "D": "Pseudomonas produces a green fluorescence (pyoverdine), not coral-red.",
+          "E": "T. rubrum (tinea cruris) has an active scaly border and does not fluoresce under a Wood's lamp."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "mskpic-56-03.jpg",
+      "tags": [
+        "picture"
+      ],
+      "source": "authored/msk-qbank/brick_56.json"
+    },
+    {
+      "id": "mskpic-56-04",
+      "topicId": "bacterial-infections-of-the-skin-and-soft-tissue",
+      "topicName": "Bacterial Infections of the Skin and Soft Tissue",
+      "stem": "A 3-year-old girl has fever and irritability. Her face is shown. The toxin responsible for this condition cleaves which protein?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Desmoglein 1"
+        },
+        {
+          "label": "B",
+          "text": "Desmoglein 3"
+        },
+        {
+          "label": "C",
+          "text": "Hemidesmosomal BP180"
+        },
+        {
+          "label": "D",
+          "text": "Keratin 14"
+        },
+        {
+          "label": "E",
+          "text": "Type VII collagen"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": {
+        "summary": "Periorificial redness with sheets of superficial peeling skin in a febrile young child is staphylococcal scalded skin syndrome. Blood-borne exfoliative toxins A and B cleave desmoglein 1 in the upper epidermis.",
+        "whyCorrect": "The split is high (granular layer), so the skin sloughs with gentle pressure (positive Nikolsky sign) and the mucosa is spared, unlike toxic epidermal necrolysis. Young children are affected because their kidneys clear the toxin poorly and they lack antibodies. Treat with anti-staphylococcal antibiotics, fluids and skin care.",
+        "whyWrongByChoice": {
+          "B": "Desmoglein 3 is targeted by autoantibodies in pemphigus vulgaris, which involves the mucosa.",
+          "C": "BP180 is the target in bullous pemphigoid, giving tense subepidermal blisters in older adults.",
+          "D": "Keratin 14 mutations cause epidermolysis bullosa simplex, an inherited blistering disease.",
+          "E": "Type VII collagen defects cause dystrophic epidermolysis bullosa, with deep blisters and scarring."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "mskpic-56-04.jpg",
+      "tags": [
+        "picture"
+      ],
+      "source": "authored/msk-qbank/brick_56.json"
+    },
+    {
+      "id": "mskpic-56-05",
+      "topicId": "bacterial-infections-of-the-skin-and-soft-tissue",
+      "topicName": "Bacterial Infections of the Skin and Soft Tissue",
+      "stem": "A 24-year-old man has had malaise for 1 week along with this rash. His palms are shown. Which organism is the most likely cause?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Coxsackievirus A16"
+        },
+        {
+          "label": "B",
+          "text": "Neisseria gonorrhoeae"
+        },
+        {
+          "label": "C",
+          "text": "Rickettsia rickettsii"
+        },
+        {
+          "label": "D",
+          "text": "Treponema pallidum"
+        },
+        {
+          "label": "E",
+          "text": "Trichophyton rubrum"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "Symmetric, copper-brown, scaly papules on both palms with systemic symptoms and lymphadenopathy are secondary syphilis, 'the great imitator', caused by Treponema pallidum.",
+        "whyCorrect": "Secondary syphilis follows the primary chancre by weeks to months as the spirochete disseminates. Look also for mucous patches, condylomata lata and moth-eaten alopecia. Treat with penicillin G.",
+        "whyWrongByChoice": {
+          "A": "Coxsackievirus A16 (hand-foot-and-mouth disease) gives oval gray vesicles with a red halo, mostly in children.",
+          "B": "Disseminated gonococcal infection causes a few painful acral pustules with arthritis and tenosynovitis.",
+          "C": "Rocky Mountain spotted fever is a petechial rash that starts at the wrists and ankles after a tick bite, not scaly papules.",
+          "E": "Tinea manuum is usually one-sided, with dry diffuse scale and no systemic illness."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "mskpic-56-05.jpg",
+      "tags": [
+        "picture"
+      ],
+      "source": "authored/msk-qbank/brick_56.json"
+    },
+    {
       "id": "mk57-001",
       "stem": "Viruses can cause skin disease by several different mechanisms. Which of the following conditions results from a virus entering the skin directly from outside, rather than from virus circulating in the blood?",
       "choices": [
@@ -1144,6 +1379,241 @@
       "topicId": "viral-infections-of-the-skin-1-of-2",
       "topicName": "Viral Infections of the Skin (1 of 2)",
       "tier": "core"
+    },
+    {
+      "id": "mskpic-57-01",
+      "topicId": "viral-infections-of-the-skin-1-of-2",
+      "topicName": "Viral Infections of the Skin (1 of 2)",
+      "stem": "A 6-year-old girl with atopic dermatitis has had these painless lesions for 2 months. Her younger brother has similar ones. Which virus family causes this condition?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Herpesviridae"
+        },
+        {
+          "label": "B",
+          "text": "Papillomaviridae"
+        },
+        {
+          "label": "C",
+          "text": "Parvoviridae"
+        },
+        {
+          "label": "D",
+          "text": "Picornaviridae"
+        },
+        {
+          "label": "E",
+          "text": "Poxviridae"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "Small, smooth, pearly, dome-shaped papules, some with a central pit (umbilication), are molluscum contagiosum, caused by a poxvirus (double-stranded DNA).",
+        "whyCorrect": "It spreads by skin-to-skin contact, fomites and auto-inoculation, mostly in children aged 3-7 and in sexually active young adults; children with eczema are more susceptible. Lesions spare the palms and soles and usually resolve on their own.",
+        "whyWrongByChoice": {
+          "A": "Herpesviruses cause grouped vesicles on a red base that crust over within days, not persistent firm papules.",
+          "B": "HPV causes warts: rough, hyperkeratotic papules without a central pit.",
+          "C": "Parvovirus B19 causes erythema infectiosum, a slapped-cheek and lacy rash.",
+          "D": "Picornaviruses (coxsackievirus) cause hand-foot-and-mouth disease with oval vesicles."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "mskpic-57-01.jpg",
+      "tags": [
+        "picture"
+      ],
+      "source": "authored/msk-qbank/brick_57.json"
+    },
+    {
+      "id": "mskpic-57-02",
+      "topicId": "viral-infections-of-the-skin-1-of-2",
+      "topicName": "Viral Infections of the Skin (1 of 2)",
+      "stem": "This is a biopsy of a 3-mm skin-colored papule from the lower abdomen of a 25-year-old man. Which is the most likely diagnosis?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Common wart"
+        },
+        {
+          "label": "B",
+          "text": "Herpes simplex infection"
+        },
+        {
+          "label": "C",
+          "text": "Keratoacanthoma"
+        },
+        {
+          "label": "D",
+          "text": "Molluscum contagiosum"
+        },
+        {
+          "label": "E",
+          "text": "Seborrheic keratosis"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "A cup-shaped lobule of epidermis packed with large eosinophilic cytoplasmic inclusions (molluscum or Henderson-Paterson bodies) that fill the keratinocytes and shed into a central crater is molluscum contagiosum.",
+        "whyCorrect": "The inclusions are masses of poxvirus that grow larger and pinker toward the surface. In adults molluscum can be sexually transmitted, with lesions on the lower abdomen, groin and genitals.",
+        "whyWrongByChoice": {
+          "A": "A common wart shows papillomatosis, hyperkeratosis and koilocytes, not large intracytoplasmic inclusion bodies.",
+          "B": "Herpes simplex shows multinucleated keratinocytes with molded nuclei and intranuclear inclusions.",
+          "C": "Keratoacanthoma is a crateriform squamous proliferation with glassy keratinocytes, without viral inclusions.",
+          "E": "Seborrheic keratosis has basaloid cells with horn cysts, without inclusions."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "mskpic-57-02.jpg",
+      "tags": [
+        "picture"
+      ],
+      "source": "authored/msk-qbank/brick_57.json"
+    },
+    {
+      "id": "mskpic-57-03",
+      "topicId": "viral-infections-of-the-skin-1-of-2",
+      "topicName": "Viral Infections of the Skin (1 of 2)",
+      "stem": "This high-power view is from the upper epidermis of a rough papule on a 30-year-old woman's finger. The cell change shown is characteristic of infection by which virus?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Herpes simplex virus 1"
+        },
+        {
+          "label": "B",
+          "text": "Human papillomavirus"
+        },
+        {
+          "label": "C",
+          "text": "Molluscum contagiosum virus"
+        },
+        {
+          "label": "D",
+          "text": "Parvovirus B19"
+        },
+        {
+          "label": "E",
+          "text": "Varicella-zoster virus"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "Upper-epidermal keratinocytes with shrunken, dark (pyknotic, hyperchromatic) nuclei surrounded by a clear perinuclear halo are koilocytes, the hallmark cell of an HPV wart.",
+        "whyCorrect": "Warts also show symmetric epidermal hyperplasia and hyperkeratosis. Common warts are HPV types 2 and 4, plantar warts type 1, flat warts types 3 and 10, and genital warts types 6 and 11.",
+        "whyWrongByChoice": {
+          "A": "HSV causes multinucleated giant cells with molded nuclei and ground-glass chromatin, not perinuclear halos.",
+          "C": "Molluscum virus fills keratinocytes with large eosinophilic cytoplasmic inclusion bodies.",
+          "D": "Parvovirus B19 infects erythroid precursors; it does not make a localized epidermal papule.",
+          "E": "VZV shows the same multinucleated cells as HSV in vesicles, not koilocytes."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "mskpic-57-03.jpg",
+      "tags": [
+        "picture"
+      ],
+      "source": "authored/msk-qbank/brick_57.json"
+    },
+    {
+      "id": "mskpic-57-04",
+      "topicId": "viral-infections-of-the-skin-1-of-2",
+      "topicName": "Viral Infections of the Skin (1 of 2)",
+      "stem": "A 2-year-old boy had a headache, low-grade fever, and sore throat about 10 days ago. He now feels well but has this rash. His mother is 18 weeks pregnant and has never had this infection. Which fetal complication is she at greatest risk of if infected?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Cataracts, deafness, and patent ductus arteriosus"
+        },
+        {
+          "label": "B",
+          "text": "Chorioretinitis and hydrocephalus"
+        },
+        {
+          "label": "C",
+          "text": "Hydrops fetalis"
+        },
+        {
+          "label": "D",
+          "text": "Limb hypoplasia and cicatricial skin scars"
+        },
+        {
+          "label": "E",
+          "text": "Microcephaly with periventricular calcifications"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "Bright red 'slapped' cheeks with a lacy, reticulate rash on the trunk and limbs in a well child after a mild prodrome is erythema infectiosum (fifth disease), caused by parvovirus B19.",
+        "whyCorrect": "Parvovirus B19 infects erythroid progenitors through the P antigen. In a pregnant woman it can cause fetal anemia and hydrops fetalis, with possible miscarriage. It also causes aplastic crisis in sickle cell disease and symmetric polyarthritis in adults.",
+        "whyWrongByChoice": {
+          "A": "This triad is congenital rubella syndrome.",
+          "B": "Chorioretinitis, hydrocephalus and diffuse intracranial calcifications are congenital toxoplasmosis.",
+          "D": "Limb hypoplasia and scarring are congenital varicella syndrome.",
+          "E": "Microcephaly with periventricular calcifications is congenital CMV."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "mskpic-57-04.jpg",
+      "tags": [
+        "picture"
+      ],
+      "source": "authored/msk-qbank/brick_57.json"
+    },
+    {
+      "id": "mskpic-57-05",
+      "topicId": "viral-infections-of-the-skin-1-of-2",
+      "topicName": "Viral Infections of the Skin (1 of 2)",
+      "stem": "A 3-year-old boy who attends day care has had a low-grade fever for 2 days. His hand is shown. Which virus is the most common cause of this classic presentation?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Coxsackievirus A16"
+        },
+        {
+          "label": "B",
+          "text": "Herpes simplex virus 1"
+        },
+        {
+          "label": "C",
+          "text": "Human herpesvirus 6"
+        },
+        {
+          "label": "D",
+          "text": "Measles virus"
+        },
+        {
+          "label": "E",
+          "text": "Varicella-zoster virus"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": {
+        "summary": "Oval gray-white vesicles with a thin red halo on the palm and fingers of a febrile toddler are hand-foot-and-mouth disease, most commonly caused by coxsackievirus A16; a sore mouth from oral lesions usually comes first.",
+        "whyCorrect": "HFMD is caused by enteroviruses (Picornaviridae, positive-sense RNA). Coxsackie A6 gives more severe, atypical disease (and eczema coxsackium and later nail shedding), and enterovirus 71 can cause encephalitis, flaccid paralysis and myocarditis.",
+        "whyWrongByChoice": {
+          "B": "HSV-1 causes gingivostomatitis and grouped vesicles on the lips, not oval palmar vesicles.",
+          "C": "HHV-6 causes roseola: high fever, then a pink macular rash on the trunk once the fever breaks.",
+          "D": "Measles gives Koplik spots and a maculopapular rash spreading from the head down.",
+          "E": "Varicella vesicles appear in crops mainly on the trunk and scalp, and mostly spare the palms."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "mskpic-57-05.jpg",
+      "tags": [
+        "picture"
+      ],
+      "source": "authored/msk-qbank/brick_57.json"
     },
     {
       "id": "mk58-001",
@@ -1718,6 +2188,241 @@
       "topicId": "viral-infections-of-the-skin-2-of-2",
       "topicName": "Viral Infections of the Skin (2 of 2)",
       "tier": "core"
+    },
+    {
+      "id": "mskpic-58-01",
+      "topicId": "viral-infections-of-the-skin-2-of-2",
+      "topicName": "Viral Infections of the Skin (2 of 2)",
+      "stem": "An infant with moderate-to-severe atopic dermatitis develops this eruption over 2 days. What is the diagnosis?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Bullous impetigo"
+        },
+        {
+          "label": "B",
+          "text": "Chickenpox"
+        },
+        {
+          "label": "C",
+          "text": "Eczema herpeticum"
+        },
+        {
+          "label": "D",
+          "text": "Erythema multiforme"
+        },
+        {
+          "label": "E",
+          "text": "Molluscum contagiosum"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "Countless small, uniform, punched-out crusted erosions concentrated on eczematous facial skin are eczema herpeticum, HSV superinfection (usually HSV-1) of pre-existing eczema.",
+        "whyCorrect": "Exposure to someone with a cold sore is the classic history. It can be severe or disseminated and needs prompt systemic acyclovir.",
+        "whyWrongByChoice": {
+          "A": "Impetigo gives honey-colored crusts or flaccid bullae, not countless uniform punched-out erosions.",
+          "B": "Varicella lesions are scattered over the trunk and face in different stages, not clustered on eczematous skin.",
+          "D": "EM produces target lesions, mainly acral, not monomorphic erosions.",
+          "E": "Molluscum gives firm, umbilicated, flesh-colored papules, not crusted erosions."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "mskpic-58-01.jpg",
+      "tags": [
+        "picture"
+      ],
+      "source": "authored/msk-qbank/brick_58.json"
+    },
+    {
+      "id": "mskpic-58-02",
+      "topicId": "viral-infections-of-the-skin-2-of-2",
+      "topicName": "Viral Infections of the Skin (2 of 2)",
+      "stem": "A 28-year-old woman develops this painful lesion on her finger. Which of the following is the most appropriate management?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Incision and drainage"
+        },
+        {
+          "label": "B",
+          "text": "Intralesional triamcinolone"
+        },
+        {
+          "label": "C",
+          "text": "Oral acyclovir"
+        },
+        {
+          "label": "D",
+          "text": "Oral cephalexin"
+        },
+        {
+          "label": "E",
+          "text": "Topical clotrimazole"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "Grouped, coalescing vesicles on a red, swollen finger are herpetic whitlow, HSV infection of the digit. The grouping of vesicles gives away the diagnosis.",
+        "whyCorrect": "Dental hygienists are the classic at-risk profession. Treat with an antiviral and do not incise and drain.",
+        "whyWrongByChoice": {
+          "A": "Incising herpetic whitlow is contraindicated; it can spread the infection and does not help.",
+          "B": "Steroid injection has no role and may worsen a viral infection.",
+          "D": "This is a viral infection, not a bacterial felon or paronychia.",
+          "E": "This is not a fungal infection."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "mskpic-58-02.jpg",
+      "tags": [
+        "picture"
+      ],
+      "source": "authored/msk-qbank/brick_58.json"
+    },
+    {
+      "id": "mskpic-58-03",
+      "topicId": "viral-infections-of-the-skin-2-of-2",
+      "topicName": "Viral Infections of the Skin (2 of 2)",
+      "stem": "A patient with eye pain, redness and photophobia has these findings on slit-lamp examination, the lower images after fluorescein staining. What is the most likely cause?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Acanthamoeba"
+        },
+        {
+          "label": "B",
+          "text": "Adenovirus"
+        },
+        {
+          "label": "C",
+          "text": "Herpes simplex virus"
+        },
+        {
+          "label": "D",
+          "text": "Neisseria gonorrhoeae"
+        },
+        {
+          "label": "E",
+          "text": "Pseudomonas aeruginosa"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "Branching (dendritic) corneal epithelial ulcers that stain with fluorescein are the hallmark of HSV keratitis.",
+        "whyCorrect": "Herpes keratitis is an ocular surface HSV infection and can scar the cornea and threaten vision.",
+        "whyWrongByChoice": {
+          "A": "Acanthamoeba keratitis in contact-lens wearers gives a ring infiltrate, not branching ulcers.",
+          "B": "Adenoviral keratoconjunctivitis gives subepithelial infiltrates, not dendrites.",
+          "D": "Gonococcal conjunctivitis is hyperacute and purulent, without dendritic ulcers.",
+          "E": "Bacterial keratitis gives a round, suppurative corneal ulcer."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "mskpic-58-03.jpg",
+      "tags": [
+        "picture"
+      ],
+      "source": "authored/msk-qbank/brick_58.json"
+    },
+    {
+      "id": "mskpic-58-04",
+      "topicId": "viral-infections-of-the-skin-2-of-2",
+      "topicName": "Viral Infections of the Skin (2 of 2)",
+      "stem": "A 24-year-old man develops this eruption on his hands. Which infection most commonly triggers it?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Epstein-Barr virus"
+        },
+        {
+          "label": "B",
+          "text": "Herpes simplex virus"
+        },
+        {
+          "label": "C",
+          "text": "Mycoplasma pneumoniae"
+        },
+        {
+          "label": "D",
+          "text": "Parvovirus B19"
+        },
+        {
+          "label": "E",
+          "text": "Streptococcus pyogenes"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "Round lesions with dusky centers and concentric red rings on the palm and fingers are the target lesions of erythema multiforme.",
+        "whyCorrect": "EM is an immune reaction of skin and mucosa most commonly caused by HSV; it begins 10–14 days after infection and lasts 2–6 weeks.",
+        "whyWrongByChoice": {
+          "A": "EBV is associated with a morbilliform rash after aminopenicillins, not target lesions.",
+          "C": "Mycoplasma is a recognized trigger (especially in children), but HSV is the most common.",
+          "D": "Parvovirus gives slapped cheeks and a lacy reticular rash, not target lesions.",
+          "E": "Strep is linked to erythema nodosum and scarlet fever, not classically to EM."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "mskpic-58-04.jpg",
+      "tags": [
+        "picture"
+      ],
+      "source": "authored/msk-qbank/brick_58.json"
+    },
+    {
+      "id": "mskpic-58-05",
+      "topicId": "viral-infections-of-the-skin-2-of-2",
+      "topicName": "Viral Infections of the Skin (2 of 2)",
+      "stem": "A 62-year-old patient has this painful eruption. Which of the following is the most important next step?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Bacterial culture of a crusted lesion"
+        },
+        {
+          "label": "B",
+          "text": "Herpes zoster vaccination"
+        },
+        {
+          "label": "C",
+          "text": "Same-day ophthalmology evaluation"
+        },
+        {
+          "label": "D",
+          "text": "Skin biopsy of the forehead"
+        },
+        {
+          "label": "E",
+          "text": "Topical mupirocin"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "Grouped vesicles and crusts across the forehead and upper eyelid in one dermatome, with eyelid swelling, are herpes zoster of V1 (zoster ophthalmicus). A vesicle on the tip of the nose (Hutchinson sign) would indicate nasociliary involvement and high eye risk.",
+        "whyCorrect": "V1 zoster is an ophthalmologic emergency: patients need ophthalmology within 12–24 hours along with antiviral therapy, because corneal involvement can cause blindness.",
+        "whyWrongByChoice": {
+          "A": "Culture does not address the threat to vision and delays care.",
+          "B": "Vaccination prevents zoster; it does not treat an active episode.",
+          "D": "The diagnosis is clinical; biopsy is not needed.",
+          "E": "This is a viral infection; topical antibacterials do not help."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "mskpic-58-05.jpg",
+      "tags": [
+        "picture"
+      ],
+      "source": "authored/msk-qbank/brick_58.json"
     }
   ]
 }

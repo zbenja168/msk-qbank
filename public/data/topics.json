@@ -683,31 +683,31 @@
           "id": "bacterial-infections-of-the-skin-and-soft-tissue",
           "name": "Bacterial Infections of the Skin and Soft Tissue",
           "sourceFile": "MSK Brick 56",
-          "coreCount": 12,
+          "coreCount": 17,
           "extraCount": 24,
-          "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 11
+          "questionCount": 41,
+          "hyCount": 17,
+          "hyCoreCount": 16
         },
         {
           "id": "viral-infections-of-the-skin-1-of-2",
           "name": "Viral Infections of the Skin (1 of 2)",
           "sourceFile": "MSK Brick 57",
-          "coreCount": 12,
+          "coreCount": 17,
           "extraCount": 24,
-          "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 9
+          "questionCount": 41,
+          "hyCount": 17,
+          "hyCoreCount": 14
         },
         {
           "id": "viral-infections-of-the-skin-2-of-2",
           "name": "Viral Infections of the Skin (2 of 2)",
           "sourceFile": "MSK Brick 58",
-          "coreCount": 12,
+          "coreCount": 17,
           "extraCount": 24,
-          "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 9
+          "questionCount": 41,
+          "hyCount": 17,
+          "hyCoreCount": 14
         }
       ],
       "week": 7,
@@ -722,11 +722,11 @@
           "id": "cutaneous-manifestations-of-internal-disease",
           "name": "Cutaneous Manifestations of Internal Disease",
           "sourceFile": "MSK Brick 59",
-          "coreCount": 12,
+          "coreCount": 17,
           "extraCount": 24,
-          "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 10
+          "questionCount": 41,
+          "hyCount": 17,
+          "hyCoreCount": 15
         }
       ],
       "week": 7,
@@ -734,5 +734,5 @@
       "weekSubtitle": "Skin Infections & Internal Disease"
     }
   ],
-  "totalQuestions": 2193
+  "totalQuestions": 2213
 }
