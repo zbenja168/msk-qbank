@@ -1,3 +1,4 @@
+import { publishTopicIds } from '../utils/topicReset';
 import { useState, useEffect } from 'react';
 import { TopicsIndex } from '../types/topic';
 import { ProgressData } from '../types/progress';
@@ -69,6 +70,7 @@ export function useTopicProgress(
           }
         }
         setIdsByTopic(map);
+        publishTopicIds(map);
       })
       .catch(() => { if (live) setIdsByTopic(new Map()); });
     return () => { live = false; };

@@ -13,6 +13,7 @@
 import { useMemo, useState } from 'react';
 import { SITE } from '../siteConfig';
 import { lectureName } from './SiteHeader';
+import { resetTopic } from '../utils/topicReset';
 
 export interface PickerTopic {
   id: string;
@@ -75,7 +76,12 @@ function topicMetrics(
     if (hyMode) return !!s.hyComplete;
     return on(t.id) ? s.complete : (s.coreComplete ?? s.complete);
   };
-  return { total, remaining, done };
+  /** Answers in the topic across every tier (what a reset would clear). */
+  const answered = (t: PickerTopic): number => {
+    const s = stat(t.id);
+    return s ? Math.max(0, s.total - s.remaining) : 0;
+  };
+  return { total, remaining, done, answered };
 }
 
 type Metrics = ReturnType<typeof topicMetrics>;
@@ -271,7 +277,7 @@ function SessionRow({ category, m, selectedTopicIds, statsReady, onToggleTopic, 
             return (
               <li key={t.id}>
                 <label className={`at-pk-lect${tDone ? ' is-done' : ''}`}
-                       title={tDone ? 'Every question here is answered. Reset progress to take them again.' : undefined}>
+                       title={tDone ? 'Every question here is answered. Use Reset to take them again.' : undefined}>
                   <input type="checkbox" className="at-pk-sr" checked={selectedTopicIds.has(t.id)} disabled={tDone}
                          onChange={() => onToggleTopic(t.id)} />
                   <Check state={selectedTopicIds.has(t.id) ? 'on' : 'off'} />
@@ -280,6 +286,19 @@ function SessionRow({ category, m, selectedTopicIds, statsReady, onToggleTopic, 
                     {tDone ? 'Done' : rem !== null && rem < tot ? `${rem} left` : `${tot} Qs`}
                   </span>
                 </label>
+                {m.answered(t) > 0 && (
+                  <button type="button" className="at-pk-reset"
+                          aria-label={`Reset ${lectureName(t.name)}`}
+                          title="Clear your answers in this lecture so you can take it again"
+                          onClick={() => {
+                            const n = m.answered(t);
+                            if (window.confirm(`Reset "${lectureName(t.name)}"?
+
+Your ${n} answer${n === 1 ? '' : 's'} in this lecture will be cleared so you can take its questions again. Every other lecture keeps its progress.`)) resetTopic(t.id);
+                          }}>
+                    Reset
+                  </button>
+                )}
               </li>
             );
           })}

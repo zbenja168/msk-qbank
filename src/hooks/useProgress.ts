@@ -1,7 +1,8 @@
 import { useState, useCallback, useEffect } from 'react';
 import { ProgressData, AnswerRecord, Session } from '../types/progress';
 import { loadProgress, saveProgress, clearProgress as clearStore } from '../utils/storage';
-import { pullProgress, pushProgress, canSync } from '../utils/sync';
+import { pullProgress, pushProgress, canSync, applyResets } from '../utils/sync';
+import { RESET_EVENT, type ResetDetail } from '../utils/topicReset';
 
 export function useProgress() {
   const [progress, setProgress] = useState<ProgressData>(() => loadProgress());
@@ -54,9 +55,30 @@ export function useProgress() {
     });
   }, [persist]);
 
+  // One lecture: drop its answers and leave a reset marker, so a synced
+  // device that still holds the old answers can't merge them back.
+  const resetTopic = useCallback((topicId: string, ids: string[]) => {
+    setProgress(prev => persist(applyResets({
+      ...prev,
+      resets: { ...(prev.resets || {}), [topicId]: { at: new Date().toISOString(), ids } },
+    })));
+  }, [persist]);
+
+  // The picker's per-lecture Reset buttons fire this (utils/topicReset).
+  useEffect(() => {
+    const on = (e: Event) => {
+      const d = (e as CustomEvent<ResetDetail>).detail;
+      if (d && d.topicId && d.ids?.length) resetTopic(d.topicId, d.ids);
+    };
+    window.addEventListener(RESET_EVENT, on);
+    return () => window.removeEventListener(RESET_EVENT, on);
+  }, [resetTopic]);
+
   const clearAllProgress = useCallback(() => {
     clearStore();
-    const fresh = loadProgress();
+    // The marker makes the reset stick on other signed-in devices too.
+    const fresh = { ...loadProgress(), clearedAt: new Date().toISOString() };
+    saveProgress(fresh);
     // Clearing has to reach the account too, or the next load pulls it all back.
     pushProgress(fresh);
     setProgress(fresh);
@@ -67,6 +89,7 @@ export function useProgress() {
     recordAnswer,
     recordSession,
     toggleBookmark,
+    resetTopic,
     clearAllProgress,
     syncing,
     synced: canSync(),
