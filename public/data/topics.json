@@ -11,8 +11,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 10
+          "hyCount": 6,
+          "hyCoreCount": 6
         },
         {
           "id": "anatomy-of-the-spinal-cord",
@@ -21,8 +21,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 8
+          "hyCount": 6,
+          "hyCoreCount": 5
         },
         {
           "id": "histology-of-bone-and-cartilage",
@@ -31,8 +31,8 @@
           "coreCount": 14,
           "extraCount": 24,
           "questionCount": 38,
-          "hyCount": 14,
-          "hyCoreCount": 11
+          "hyCount": 7,
+          "hyCoreCount": 7
         },
         {
           "id": "spine-disorders",
@@ -41,8 +41,8 @@
           "coreCount": 13,
           "extraCount": 24,
           "questionCount": 37,
-          "hyCount": 13,
-          "hyCoreCount": 10
+          "hyCount": 6,
+          "hyCoreCount": 6
         }
       ],
       "week": 1,
@@ -60,8 +60,8 @@
           "coreCount": 13,
           "extraCount": 24,
           "questionCount": 37,
-          "hyCount": 13,
-          "hyCoreCount": 12
+          "hyCount": 6,
+          "hyCoreCount": 6
         },
         {
           "id": "congenital-disorders-of-the-musculoskeletal-system",
@@ -70,8 +70,8 @@
           "coreCount": 15,
           "extraCount": 24,
           "questionCount": 39,
-          "hyCount": 15,
-          "hyCoreCount": 10
+          "hyCount": 9,
+          "hyCoreCount": 8
         },
         {
           "id": "ehlers-danlos-syndrome-and-marfan-syndrome",
@@ -80,8 +80,8 @@
           "coreCount": 14,
           "extraCount": 24,
           "questionCount": 38,
-          "hyCount": 14,
-          "hyCoreCount": 13
+          "hyCount": 7,
+          "hyCoreCount": 7
         },
         {
           "id": "acquired-bone-disorders",
@@ -90,8 +90,8 @@
           "coreCount": 13,
           "extraCount": 24,
           "questionCount": 37,
-          "hyCount": 13,
-          "hyCoreCount": 11
+          "hyCount": 7,
+          "hyCoreCount": 7
         }
       ],
       "week": 1,
@@ -109,8 +109,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 8
+          "hyCount": 6,
+          "hyCoreCount": 5
         },
         {
           "id": "neuromuscular-junction-disorders",
@@ -119,8 +119,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 9
+          "hyCount": 6,
+          "hyCoreCount": 5
         },
         {
           "id": "muscle-metabolism",
@@ -129,8 +129,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 11
+          "hyCount": 6,
+          "hyCoreCount": 6
         },
         {
           "id": "skeletal-muscle-adaptations",
@@ -139,8 +139,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 9
+          "hyCount": 6,
+          "hyCoreCount": 5
         }
       ],
       "week": 1,
@@ -158,8 +158,8 @@
           "coreCount": 13,
           "extraCount": 24,
           "questionCount": 37,
-          "hyCount": 13,
-          "hyCoreCount": 11
+          "hyCount": 6,
+          "hyCoreCount": 6
         },
         {
           "id": "vasculature-and-lymphatics-of-the-upper-extremities",
@@ -168,8 +168,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 9
+          "hyCount": 2,
+          "hyCoreCount": 2
         }
       ],
       "week": 2,
@@ -187,8 +187,8 @@
           "coreCount": 14,
           "extraCount": 24,
           "questionCount": 38,
-          "hyCount": 14,
-          "hyCoreCount": 13
+          "hyCount": 8,
+          "hyCoreCount": 8
         },
         {
           "id": "muscular-dystrophy",
@@ -197,8 +197,8 @@
           "coreCount": 13,
           "extraCount": 24,
           "questionCount": 37,
-          "hyCount": 13,
-          "hyCoreCount": 10
+          "hyCount": 6,
+          "hyCoreCount": 6
         },
         {
           "id": "traumatic-muscle-injury",
@@ -207,8 +207,8 @@
           "coreCount": 13,
           "extraCount": 24,
           "questionCount": 37,
-          "hyCount": 13,
-          "hyCoreCount": 12
+          "hyCount": 7,
+          "hyCoreCount": 6
         },
         {
           "id": "common-tendon-bursa-and-joint-capsule-disorders",
@@ -217,8 +217,8 @@
           "coreCount": 13,
           "extraCount": 24,
           "questionCount": 37,
-          "hyCount": 13,
-          "hyCoreCount": 11
+          "hyCount": 7,
+          "hyCoreCount": 6
         }
       ],
       "week": 2,
@@ -236,8 +236,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 9
+          "hyCount": 6,
+          "hyCoreCount": 6
         },
         {
           "id": "upper-extremity-injuries",
@@ -246,8 +246,8 @@
           "coreCount": 16,
           "extraCount": 24,
           "questionCount": 40,
-          "hyCount": 16,
-          "hyCoreCount": 14
+          "hyCount": 10,
+          "hyCoreCount": 10
         },
         {
           "id": "upper-extremity-nerve-entrapment-syndromes",
@@ -256,8 +256,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 11,
-          "hyCoreCount": 9
+          "hyCount": 5,
+          "hyCoreCount": 4
         },
         {
           "id": "pharmacologic-treatment-of-musculoskeletal-pain",
@@ -266,8 +266,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 8
+          "hyCount": 6,
+          "hyCoreCount": 5
         }
       ],
       "week": 2,
@@ -285,8 +285,8 @@
           "coreCount": 13,
           "extraCount": 24,
           "questionCount": 37,
-          "hyCount": 13,
-          "hyCoreCount": 11
+          "hyCount": 6,
+          "hyCoreCount": 6
         },
         {
           "id": "vasculature-and-lymphatics-of-the-lower-extremities",
@@ -295,8 +295,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 8
+          "hyCount": 6,
+          "hyCoreCount": 6
         },
         {
           "id": "histology-of-adipose-tissue",
@@ -305,8 +305,8 @@
           "coreCount": 13,
           "extraCount": 24,
           "questionCount": 37,
-          "hyCount": 12,
-          "hyCoreCount": 9
+          "hyCount": 7,
+          "hyCoreCount": 6
         },
         {
           "id": "msk-soft-tissue-tumors",
@@ -315,8 +315,8 @@
           "coreCount": 14,
           "extraCount": 24,
           "questionCount": 38,
-          "hyCount": 14,
-          "hyCoreCount": 10
+          "hyCount": 8,
+          "hyCoreCount": 8
         }
       ],
       "week": 3,
@@ -334,8 +334,8 @@
           "coreCount": 13,
           "extraCount": 24,
           "questionCount": 37,
-          "hyCount": 13,
-          "hyCoreCount": 11
+          "hyCount": 7,
+          "hyCoreCount": 7
         },
         {
           "id": "msk-bone-tumors",
@@ -344,8 +344,8 @@
           "coreCount": 15,
           "extraCount": 24,
           "questionCount": 39,
-          "hyCount": 15,
-          "hyCoreCount": 13
+          "hyCount": 9,
+          "hyCoreCount": 9
         }
       ],
       "week": 3,
@@ -363,8 +363,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 10
+          "hyCount": 6,
+          "hyCoreCount": 5
         },
         {
           "id": "lower-extremity-injury-part-1-of-2",
@@ -373,8 +373,8 @@
           "coreCount": 13,
           "extraCount": 24,
           "questionCount": 37,
-          "hyCount": 13,
-          "hyCoreCount": 11
+          "hyCount": 7,
+          "hyCoreCount": 7
         },
         {
           "id": "lower-extremity-injury-part-2-of-2",
@@ -383,8 +383,8 @@
           "coreCount": 13,
           "extraCount": 24,
           "questionCount": 37,
-          "hyCount": 13,
-          "hyCoreCount": 11
+          "hyCount": 7,
+          "hyCoreCount": 7
         }
       ],
       "week": 3,
@@ -402,8 +402,8 @@
           "coreCount": 14,
           "extraCount": 24,
           "questionCount": 38,
-          "hyCount": 14,
-          "hyCoreCount": 12
+          "hyCount": 8,
+          "hyCoreCount": 8
         },
         {
           "id": "msk-crystal-induced-arthritis",
@@ -412,8 +412,8 @@
           "coreCount": 13,
           "extraCount": 24,
           "questionCount": 37,
-          "hyCount": 13,
-          "hyCoreCount": 11
+          "hyCount": 7,
+          "hyCoreCount": 7
         },
         {
           "id": "msk-spondyloarthropathies",
@@ -422,8 +422,8 @@
           "coreCount": 13,
           "extraCount": 24,
           "questionCount": 37,
-          "hyCount": 13,
-          "hyCoreCount": 11
+          "hyCount": 7,
+          "hyCoreCount": 7
         },
         {
           "id": "msk-septic-arthritis",
@@ -432,8 +432,8 @@
           "coreCount": 13,
           "extraCount": 24,
           "questionCount": 37,
-          "hyCount": 13,
-          "hyCoreCount": 7
+          "hyCount": 7,
+          "hyCoreCount": 5
         }
       ],
       "week": 4,
@@ -451,8 +451,8 @@
           "coreCount": 14,
           "extraCount": 24,
           "questionCount": 38,
-          "hyCount": 14,
-          "hyCoreCount": 11
+          "hyCount": 7,
+          "hyCoreCount": 6
         },
         {
           "id": "description-of-skin-lesions",
@@ -461,8 +461,8 @@
           "coreCount": 16,
           "extraCount": 24,
           "questionCount": 40,
-          "hyCount": 16,
-          "hyCoreCount": 14
+          "hyCount": 10,
+          "hyCoreCount": 10
         },
         {
           "id": "sunlight-and-the-skin",
@@ -471,8 +471,8 @@
           "coreCount": 15,
           "extraCount": 24,
           "questionCount": 39,
-          "hyCount": 15,
-          "hyCoreCount": 13
+          "hyCount": 9,
+          "hyCoreCount": 9
         },
         {
           "id": "disorders-of-pigmentation",
@@ -481,8 +481,8 @@
           "coreCount": 17,
           "extraCount": 24,
           "questionCount": 41,
-          "hyCount": 17,
-          "hyCoreCount": 14
+          "hyCount": 11,
+          "hyCoreCount": 11
         },
         {
           "id": "cutaneous-fungal-infections",
@@ -491,8 +491,8 @@
           "coreCount": 15,
           "extraCount": 24,
           "questionCount": 39,
-          "hyCount": 15,
-          "hyCoreCount": 13
+          "hyCount": 9,
+          "hyCoreCount": 9
         }
       ],
       "week": 5,
@@ -510,8 +510,8 @@
           "coreCount": 16,
           "extraCount": 24,
           "questionCount": 40,
-          "hyCount": 16,
-          "hyCoreCount": 14
+          "hyCount": 10,
+          "hyCoreCount": 10
         },
         {
           "id": "skin-cancer-malignant-melanoma",
@@ -520,8 +520,8 @@
           "coreCount": 14,
           "extraCount": 24,
           "questionCount": 38,
-          "hyCount": 14,
-          "hyCoreCount": 12
+          "hyCount": 8,
+          "hyCoreCount": 8
         },
         {
           "id": "benign-skin-lesions",
@@ -530,8 +530,8 @@
           "coreCount": 16,
           "extraCount": 24,
           "questionCount": 40,
-          "hyCount": 16,
-          "hyCoreCount": 12
+          "hyCount": 10,
+          "hyCoreCount": 9
         },
         {
           "id": "anatomy-of-the-face-and-scalp",
@@ -540,8 +540,8 @@
           "coreCount": 13,
           "extraCount": 24,
           "questionCount": 37,
-          "hyCount": 13,
-          "hyCoreCount": 11
+          "hyCount": 6,
+          "hyCoreCount": 5
         }
       ],
       "week": 5,
@@ -559,8 +559,8 @@
           "coreCount": 16,
           "extraCount": 24,
           "questionCount": 40,
-          "hyCount": 16,
-          "hyCoreCount": 13
+          "hyCount": 10,
+          "hyCoreCount": 10
         },
         {
           "id": "vesiculobullous-skin-disorders",
@@ -569,8 +569,8 @@
           "coreCount": 16,
           "extraCount": 24,
           "questionCount": 40,
-          "hyCount": 16,
-          "hyCoreCount": 15
+          "hyCount": 9,
+          "hyCoreCount": 9
         },
         {
           "id": "dermatitis",
@@ -579,8 +579,8 @@
           "coreCount": 16,
           "extraCount": 24,
           "questionCount": 40,
-          "hyCount": 16,
-          "hyCoreCount": 14
+          "hyCount": 10,
+          "hyCoreCount": 10
         },
         {
           "id": "urticaria-and-pruritus",
@@ -589,8 +589,8 @@
           "coreCount": 15,
           "extraCount": 24,
           "questionCount": 39,
-          "hyCount": 15,
-          "hyCoreCount": 11
+          "hyCount": 9,
+          "hyCoreCount": 9
         }
       ],
       "week": 6,
@@ -608,8 +608,8 @@
           "coreCount": 17,
           "extraCount": 24,
           "questionCount": 41,
-          "hyCount": 17,
-          "hyCoreCount": 15
+          "hyCount": 11,
+          "hyCoreCount": 11
         },
         {
           "id": "the-skin-in-autoimmune-diseases",
@@ -618,8 +618,8 @@
           "coreCount": 17,
           "extraCount": 24,
           "questionCount": 41,
-          "hyCount": 17,
-          "hyCoreCount": 13
+          "hyCount": 11,
+          "hyCoreCount": 9
         },
         {
           "id": "cutaneous-t-cell-lymphoma",
@@ -628,8 +628,8 @@
           "coreCount": 16,
           "extraCount": 24,
           "questionCount": 40,
-          "hyCount": 16,
-          "hyCoreCount": 13
+          "hyCount": 10,
+          "hyCoreCount": 10
         }
       ],
       "week": 6,
@@ -647,8 +647,8 @@
           "coreCount": 16,
           "extraCount": 24,
           "questionCount": 40,
-          "hyCount": 16,
-          "hyCoreCount": 12
+          "hyCount": 10,
+          "hyCoreCount": 10
         },
         {
           "id": "acne-rosacea-and-other-follicular-disorders",
@@ -657,8 +657,8 @@
           "coreCount": 16,
           "extraCount": 24,
           "questionCount": 40,
-          "hyCount": 16,
-          "hyCoreCount": 12
+          "hyCount": 10,
+          "hyCoreCount": 9
         },
         {
           "id": "infestations-bites-stings",
@@ -667,8 +667,8 @@
           "coreCount": 17,
           "extraCount": 24,
           "questionCount": 41,
-          "hyCount": 17,
-          "hyCoreCount": 12
+          "hyCount": 10,
+          "hyCoreCount": 9
         }
       ],
       "week": 6,
@@ -686,8 +686,8 @@
           "coreCount": 20,
           "extraCount": 24,
           "questionCount": 44,
-          "hyCount": 20,
-          "hyCoreCount": 19
+          "hyCount": 14,
+          "hyCoreCount": 14
         },
         {
           "id": "viral-infections-of-the-skin-1-of-2",
@@ -696,8 +696,8 @@
           "coreCount": 19,
           "extraCount": 24,
           "questionCount": 43,
-          "hyCount": 19,
-          "hyCoreCount": 16
+          "hyCount": 13,
+          "hyCoreCount": 13
         },
         {
           "id": "viral-infections-of-the-skin-2-of-2",
@@ -706,8 +706,8 @@
           "coreCount": 21,
           "extraCount": 24,
           "questionCount": 45,
-          "hyCount": 21,
-          "hyCoreCount": 18
+          "hyCount": 15,
+          "hyCoreCount": 15
         }
       ],
       "week": 7,
@@ -725,8 +725,8 @@
           "coreCount": 21,
           "extraCount": 24,
           "questionCount": 45,
-          "hyCount": 21,
-          "hyCoreCount": 19
+          "hyCount": 15,
+          "hyCoreCount": 14
         }
       ],
       "week": 7,

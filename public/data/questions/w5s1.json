@@ -47,8 +47,7 @@
       ],
       "topicId": "histology-of-the-skin",
       "topicName": "Histology of the Skin",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "mk36-002",
@@ -336,8 +335,7 @@
       ],
       "topicId": "histology-of-the-skin",
       "topicName": "Histology of the Skin",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "mk36-008",
@@ -384,8 +382,7 @@
       ],
       "topicId": "histology-of-the-skin",
       "topicName": "Histology of the Skin",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "mk36-009",
@@ -525,8 +522,7 @@
       ],
       "topicId": "histology-of-the-skin",
       "topicName": "Histology of the Skin",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "mk36-012",
@@ -574,8 +570,7 @@
       ],
       "topicId": "histology-of-the-skin",
       "topicName": "Histology of the Skin",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "mskpic-36-01",
@@ -953,8 +948,7 @@
       ],
       "topicId": "description-of-skin-lesions",
       "topicName": "Description of Skin Lesions",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "mk37-007",
@@ -1142,8 +1136,7 @@
       ],
       "topicId": "description-of-skin-lesions",
       "topicName": "Description of Skin Lesions",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "mk37-011",
@@ -1190,8 +1183,7 @@
       ],
       "topicId": "description-of-skin-lesions",
       "topicName": "Description of Skin Lesions",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "mk37-012",
@@ -1238,8 +1230,7 @@
       ],
       "topicId": "description-of-skin-lesions",
       "topicName": "Description of Skin Lesions",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "mskpic-37-01",
@@ -1523,8 +1514,7 @@
       ],
       "topicId": "sunlight-and-the-skin",
       "topicName": "Sunlight and the Skin",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "mk38-003",
@@ -1717,8 +1707,7 @@
       ],
       "topicId": "sunlight-and-the-skin",
       "topicName": "Sunlight and the Skin",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "mk38-007",
@@ -1961,8 +1950,7 @@
       ],
       "topicId": "sunlight-and-the-skin",
       "topicName": "Sunlight and the Skin",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "mk38-012",
@@ -2010,8 +1998,7 @@
       ],
       "topicId": "sunlight-and-the-skin",
       "topicName": "Sunlight and the Skin",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "mskpic-38-01",
@@ -2295,8 +2282,7 @@
       ],
       "topicId": "disorders-of-pigmentation",
       "topicName": "Disorders of Pigmentation",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "mk39-004",
@@ -2343,8 +2329,7 @@
       ],
       "topicId": "disorders-of-pigmentation",
       "topicName": "Disorders of Pigmentation",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "mk39-005",
@@ -2486,8 +2471,7 @@
       ],
       "topicId": "disorders-of-pigmentation",
       "topicName": "Disorders of Pigmentation",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "mk39-008",
@@ -3153,8 +3137,7 @@
       ],
       "topicId": "cutaneous-fungal-infections",
       "topicName": "Cutaneous Fungal Infections",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "mk40-005",
@@ -3346,8 +3329,7 @@
       ],
       "topicId": "cutaneous-fungal-infections",
       "topicName": "Cutaneous Fungal Infections",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "mk40-009",
@@ -3394,8 +3376,7 @@
       ],
       "topicId": "cutaneous-fungal-infections",
       "topicName": "Cutaneous Fungal Infections",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "mk40-010",
@@ -3443,8 +3424,7 @@
       ],
       "topicId": "cutaneous-fungal-infections",
       "topicName": "Cutaneous Fungal Infections",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "mk40-011",

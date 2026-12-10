@@ -382,8 +382,7 @@
       ],
       "topicId": "msk-osteomyelitis",
       "topicName": "MSK: Osteomyelitis",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "mk27-009",
@@ -430,8 +429,7 @@
       ],
       "topicId": "msk-osteomyelitis",
       "topicName": "MSK: Osteomyelitis",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "mk27-010",
@@ -478,8 +476,7 @@
       ],
       "topicId": "msk-osteomyelitis",
       "topicName": "MSK: Osteomyelitis",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "mk27-011",
@@ -526,8 +523,7 @@
       ],
       "topicId": "msk-osteomyelitis",
       "topicName": "MSK: Osteomyelitis",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "mk27-012",
@@ -999,8 +995,7 @@
       ],
       "topicId": "msk-bone-tumors",
       "topicName": "MSK: Bone Tumors",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "mk28-009",
@@ -1046,8 +1041,7 @@
       ],
       "topicId": "msk-bone-tumors",
       "topicName": "MSK: Bone Tumors",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "mk28-010",
@@ -1093,8 +1087,7 @@
       ],
       "topicId": "msk-bone-tumors",
       "topicName": "MSK: Bone Tumors",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "mk28-011",
@@ -1140,8 +1133,7 @@
       ],
       "topicId": "msk-bone-tumors",
       "topicName": "MSK: Bone Tumors",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "mk28-012",

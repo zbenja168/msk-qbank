@@ -287,8 +287,7 @@
       ],
       "topicId": "functional-anatomy-of-the-shoulder-arm",
       "topicName": "Functional Anatomy of the Shoulder & Arm",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "mk13-007",
@@ -335,8 +334,7 @@
       ],
       "topicId": "functional-anatomy-of-the-shoulder-arm",
       "topicName": "Functional Anatomy of the Shoulder & Arm",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "mk13-008",
@@ -430,8 +428,7 @@
       ],
       "topicId": "functional-anatomy-of-the-shoulder-arm",
       "topicName": "Functional Anatomy of the Shoulder & Arm",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "mk13-010",
@@ -479,8 +476,7 @@
       ],
       "topicId": "functional-anatomy-of-the-shoulder-arm",
       "topicName": "Functional Anatomy of the Shoulder & Arm",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "mk13-011",
@@ -527,8 +523,7 @@
       ],
       "topicId": "functional-anatomy-of-the-shoulder-arm",
       "topicName": "Functional Anatomy of the Shoulder & Arm",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "mk13-012",
@@ -717,8 +712,7 @@
       ],
       "topicId": "vasculature-and-lymphatics-of-the-upper-extremities",
       "topicName": "Vasculature and Lymphatics of the Upper Extremities",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "mk14-003",
@@ -765,8 +759,7 @@
       ],
       "topicId": "vasculature-and-lymphatics-of-the-upper-extremities",
       "topicName": "Vasculature and Lymphatics of the Upper Extremities",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "mk14-004",
@@ -908,8 +901,7 @@
       ],
       "topicId": "vasculature-and-lymphatics-of-the-upper-extremities",
       "topicName": "Vasculature and Lymphatics of the Upper Extremities",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "mk14-007",
@@ -1003,8 +995,7 @@
       ],
       "topicId": "vasculature-and-lymphatics-of-the-upper-extremities",
       "topicName": "Vasculature and Lymphatics of the Upper Extremities",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "mk14-009",
@@ -1051,8 +1042,7 @@
       ],
       "topicId": "vasculature-and-lymphatics-of-the-upper-extremities",
       "topicName": "Vasculature and Lymphatics of the Upper Extremities",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "mk14-010",
@@ -1145,8 +1135,7 @@
       ],
       "topicId": "vasculature-and-lymphatics-of-the-upper-extremities",
       "topicName": "Vasculature and Lymphatics of the Upper Extremities",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "mk14-012",
@@ -1193,8 +1182,7 @@
       ],
       "topicId": "vasculature-and-lymphatics-of-the-upper-extremities",
       "topicName": "Vasculature and Lymphatics of the Upper Extremities",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     }
   ]
 }
